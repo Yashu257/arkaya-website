@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arkaya Technologies — One company. Every build.</title>
 <meta name="description" content="Arkaya Technologies is a product-based and service-based technology company. We build our own AI products — and we build software, apps and AI for clients.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arkaya Technologies">
+<meta property="og:title" content="Arkaya Technologies — One company. Every build.">
+<meta property="og:description" content="Product-based and service-based: our own AI products, plus custom software, apps and AI agents built for clients.">
+<meta property="og:url" content="https://arkaya-website.onrender.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Arkaya Technologies — One company. Every build.">
+<meta name="twitter:description" content="Our own AI products — and software, apps & AI built for you.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141310'/%3E%3Ctext x='30' y='44' font-family='Arial Black,Arial' font-size='34' font-weight='900' fill='%23FFD94D' text-anchor='middle'%3EA%3C/text%3E%3Ctext x='50' y='24' font-family='Arial' font-size='20' font-weight='900' fill='%23FF4A2D'%3E*%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,800;1,900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -52,21 +61,21 @@ nav{position:sticky;top:0;z-index:50;background:rgba(255,246,233,.92);backdrop-f
 /* HERO BENTO */
 .hero{padding:34px 0 10px}
 .hero-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:18px}
-.hero-main{background:var(--yellow);padding:44px 44px 190px;overflow:hidden;min-height:640px}
+.hero-main{background:var(--yellow);padding:44px 44px 40px;overflow:hidden}
 .hero-chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
 .hero h1{font-size:clamp(52px,7.2vw,104px);font-weight:900}
 .hero-sub{font-size:clamp(18px,1.7vw,22px);font-weight:600;line-height:1.45;max-width:520px;margin:26px 0 32px}
 .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
-.hero-pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;max-width:54%}
+.hero-pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px;max-width:100%}
 .hero-pills .chip{text-transform:none;letter-spacing:0;font-size:14px}
-.hero-visual{position:absolute;right:30px;bottom:34px;width:42%;max-width:410px}
+.hero-visual{position:relative;margin:38px 0 8px auto;width:min(480px,92%)}
 .dash{background:var(--white);border:var(--border);border-radius:20px;padding:16px;transform:rotate(2.5deg);box-shadow:8px 8px 0 rgba(20,19,16,.9)}
 .dash-head{display:flex;align-items:center;gap:7px;font-weight:900;font-size:13px;letter-spacing:.08em;margin-bottom:12px}
 .dash-head i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);display:inline-block}
 .dash-chart{background:linear-gradient(180deg,#EAF0FF,#fff);border:2px solid var(--ink);border-radius:14px;padding:10px}
 .dash-row{display:flex;gap:10px;margin-top:12px}
 .dash-stat{flex:1;border:2px solid var(--ink);border-radius:12px;padding:10px;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
-.shapes{position:absolute;left:-120px;bottom:-46px;display:flex;align-items:flex-end;gap:0}
+.shapes{position:absolute;left:-215px;bottom:-34px;display:flex;align-items:flex-end;gap:0;transform:scale(.82);transform-origin:bottom left}
 .knot{width:130px;height:130px;border:34px solid var(--cobalt);border-radius:46% 54% 58% 42%/52% 44% 56% 48%;transform:rotate(18deg)}
 .ball{width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#FF8A70,var(--coral) 65%);border:var(--border);margin-left:-26px}
 .pill3d{width:150px;height:86px;background:var(--ink);border-radius:999px;transform:rotate(-14deg);margin-left:-20px;display:grid;place-items:center;color:var(--yellow);font-size:34px}
@@ -83,7 +92,7 @@ nav{position:sticky;top:0;z-index:50;background:rgba(255,246,233,.92);backdrop-f
 .chat .who span{color:#8a8578;font-weight:700}
 .bubble{background:#F1EDE3;border-radius:14px;padding:11px 14px;font-weight:600;font-size:15px;margin-top:10px;line-height:1.4}
 .bubble.me{background:var(--ink);color:#fff;margin-left:34px}
-@media(max-width:1020px){.hero-grid{grid-template-columns:1fr}.hero-visual{display:none}.hero-main{min-height:0;padding:34px 26px 40px}.hero-pills{max-width:100%}.burst{display:none}}
+@media(max-width:1020px){.hero-grid{grid-template-columns:1fr}.hero-main{padding:34px 26px 34px}.hero-visual{width:100%;margin-top:30px}.shapes{display:none}.burst{width:112px;height:112px;padding:24px 18px;font-size:11px}}
 /* MARQUEE */
 .marquee{background:var(--ink);color:#fff;border-top:var(--border);border-bottom:var(--border);overflow:hidden;padding:16px 0;margin:44px 0 30px;transform:rotate(-.6deg) scale(1.02)}
 .marquee-track{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite;font-weight:900;font-size:24px;letter-spacing:.04em;white-space:nowrap}
@@ -91,7 +100,7 @@ nav{position:sticky;top:0;z-index:50;background:rgba(255,246,233,.92);backdrop-f
 .marquee-track .y{color:var(--yellow)} .marquee-track .c{color:var(--coral)} .marquee-track .m{color:#7EE2B8} .marquee-track .l{color:var(--lav)}
 @keyframes scroll{to{transform:translateX(-50%)}}
 /* SECTIONS */
-section{padding:84px 0 8px}
+section{padding:72px 0 8px;scroll-margin-top:84px}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
 .sec-head h2{font-size:clamp(40px,5.4vw,72px);font-weight:900}
 .sec-head p{font-size:19px;font-weight:600;line-height:1.5;max-width:460px}
@@ -161,7 +170,7 @@ section{padding:84px 0 8px}
 @media(max-width:1020px){.why{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.why{grid-template-columns:1fr}}
 /* FAQ */
-.faq{max-width:860px}
+.faq{max-width:1040px;margin:0 auto}
 .faq-item{background:var(--white);border:var(--border);border-radius:20px;margin-bottom:14px;overflow:hidden}
 .faq-q{width:100%;background:none;border:none;font:inherit;font-weight:900;font-size:19px;text-align:left;padding:22px 26px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center}
 .faq-q .plus{font-size:26px;transition:transform .25s;flex:none}
@@ -182,6 +191,42 @@ footer{border-top:var(--border);padding:34px 0 40px;background:var(--cream)}
 .reveal{opacity:0;transform:translateY(36px)}
 .no-anim .reveal{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.reveal{opacity:1;transform:none}}
+/* v4 upgrades */
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:8px}
+.tile{will-change:transform}
+.demo-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:18px;align-items:stretch}
+.demo-panel{padding:34px}
+.demo-pick{background:var(--lav)}
+.demo-stage{background:var(--ink);color:#fff}
+.biz-row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 22px}
+.biz-btn,.q-btn{font:inherit;font-weight:900;border:var(--border);border-radius:999px;padding:11px 18px;background:var(--white);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.biz-btn:hover,.q-btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.biz-btn[aria-pressed="true"]{background:var(--ink);color:var(--yellow)}
+.q-list{display:grid;gap:12px}
+.q-btn{text-align:left;border-radius:18px;padding:16px 18px;font-weight:800;line-height:1.4}
+.sample-tag{display:inline-block;background:var(--coral);color:#fff;border:2px solid #fff;border-radius:999px;padding:5px 13px;font-weight:900;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.demo-chat{background:var(--white);color:var(--ink);border-radius:20px;padding:20px;margin-top:18px;min-height:250px}
+.demo-chat .who{font-weight:900;font-size:13px;display:flex;justify-content:space-between;color:#6b6656}
+.typing{display:inline-flex;gap:5px;padding:12px 16px;background:#F1EDE3;border-radius:14px;margin-top:12px}
+.typing i{width:8px;height:8px;border-radius:50%;background:var(--ink);animation:blink 1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blink{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+.owner-chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.owner-chips span{background:var(--mint);border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-weight:900;font-size:13px;opacity:0;transform:translateY(8px) scale(.94);transition:all .35s cubic-bezier(.2,1.6,.4,1)}
+.owner-chips span.on{opacity:1;transform:none}
+.demo-note{font-weight:700;font-size:14px;margin-top:16px;opacity:.85}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cta .btn.alt{background:transparent;color:#fff;border-color:#fff}
+.cta .btn.alt:hover{box-shadow:5px 5px 0 var(--yellow)}
+@media(max-width:640px){.burst{display:none}}
+@media(max-width:900px){
+ .demo-grid{grid-template-columns:1fr}.demo-panel{padding:26px}
+ .pillar .sticker,.side-tile .sticker,.s-agents .sticker{position:relative!important;top:auto!important;right:auto!important;display:inline-block;margin-bottom:16px;transform:rotate(-2deg)}
+ .pillar .num{margin-top:2px}
+ .cta{padding:52px 24px}.cta .sticker{display:none}
+}
+@media(prefers-reduced-motion:reduce){.typing i{animation:none}html{scroll-behavior:auto}}
+
 </style>
 </head>
 <body>
@@ -189,7 +234,7 @@ footer{border-top:var(--border);padding:34px 0 40px;background:var(--cream)}
   <div class="nav-in">
     <a class="logo" href="#top"><span class="mark">A</span><span>ARKAYA<span class="star">*</span><small>TECHNOLOGIES</small></span></a>
     <div class="nav-links">
-      <a href="#products">Products</a><a href="#services">Services</a><a href="#how">How we work</a><a href="#faq">FAQ</a>
+      <a href="#products">Products</a><a href="#services">Services</a><a href="#demo">Try the agent</a><a href="#how">How we work</a><a href="#faq">FAQ</a>
     </div>
     <div class="nav-cta">
       <a class="btn ghost" href="mailto:team@arkayatech.in?subject=Book%20a%20free%20call%20with%20Arkaya">Book a call</a>
@@ -346,6 +391,38 @@ footer{border-top:var(--border);padding:34px 0 40px;background:var(--cream)}
   </div>
 </section>
 
+
+<section class="wrap" id="demo" aria-labelledby="demo-title">
+  <div class="sec-head reveal">
+    <div><div class="eyebrow">Try it yourself</div><h2 id="demo-title">Be the customer<br>for a <span class="it">minute.</span></h2></div>
+    <p>Pick a business, tap a real customer question, and watch the agent answer, book and follow up. Sample only — nothing is sent anywhere.</p>
+  </div>
+  <div class="demo-grid">
+    <div class="tile demo-panel demo-pick reveal">
+      <span class="chip">1 · Pick a business</span>
+      <div class="biz-row" role="group" aria-label="Choose a sample business type">
+        <button class="biz-btn" data-biz="clinic" aria-pressed="true">Clinic</button>
+        <button class="biz-btn" data-biz="salon" aria-pressed="false">Salon</button>
+        <button class="biz-btn" data-biz="coaching" aria-pressed="false">Coaching</button>
+        <button class="biz-btn" data-biz="realestate" aria-pressed="false">Real estate</button>
+      </div>
+      <span class="chip">2 · Ask like a customer</span>
+      <div class="q-list" id="demo-questions" style="margin-top:18px"></div>
+    </div>
+    <div class="tile demo-panel demo-stage reveal">
+      <span class="sample-tag">Sample demo</span>
+      <div class="demo-chat" aria-live="polite" aria-label="Sample agent conversation">
+        <div class="who"><span id="demo-who">Clinic agent</span><span>sample</span></div>
+        <div id="demo-thread">
+          <div class="bubble">Hi! Tap a question on the left and I'll answer like your agent would — instantly, even at 2 AM.</div>
+        </div>
+        <div class="owner-chips" id="demo-chips" aria-label="What the owner sees"></div>
+      </div>
+      <p class="demo-note">Owner view: every chat becomes a saved lead with a follow-up — no enquiry dies in a thread.</p>
+    </div>
+  </div>
+</section>
+
 <section class="wrap" id="how">
   <div class="sec-head reveal">
     <div><div class="eyebrow">How we work</div><h2>First call →<br>live <span class="it">build.</span></h2></div>
@@ -376,12 +453,12 @@ footer{border-top:var(--border);padding:34px 0 40px;background:var(--cream)}
     <div><div class="eyebrow">FAQ</div><h2>Asked a lot.<br>Answered <span class="it">straight.</span></h2></div>
   </div>
   <div class="faq">
-    <div class="faq-item reveal"><button class="faq-q">Are you product-based or service-based?<span class="plus">+</span></button><div class="faq-a"><p>Both — equally. We build and own our AI products, and we build software, apps and AI for clients. Each side makes the other better.</p></div></div>
-    <div class="faq-item reveal"><button class="faq-q">Will the AI give wrong answers?<span class="plus">+</span></button><div class="faq-a"><p>Agents are trained only on information you approve, with guardrails. When unsure, they hand over to a human instead of guessing.</p></div></div>
-    <div class="faq-item reveal"><button class="faq-q">Which channels do agents work on?<span class="plus">+</span></button><div class="faq-a"><p>WhatsApp, Instagram DMs and website chat to start, with more channels via integrations. For WhatsApp automation at scale, we set up the official API with you.</p></div></div>
-    <div class="faq-item reveal"><button class="faq-q">What does it cost?<span class="plus">+</span></button><div class="faq-a"><p>It depends on scope — you get a fixed quote in writing before work starts. Third-party usage (like Meta or AI APIs) is billed at actuals to your own accounts.</p></div></div>
-    <div class="faq-item reveal"><button class="faq-q">How long to go live?<span class="plus">+</span></button><div class="faq-a"><p>A first agent or workflow is the usual starting point. Your exact timeline goes in the written scope — no invented guarantees.</p></div></div>
-    <div class="faq-item reveal"><button class="faq-q">Am I locked in?<span class="plus">+</span></button><div class="faq-a"><p>No. You own your data, leads and accounts. Start small, expand when it earns its place.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Are you product-based or service-based?<span class="plus">+</span></button><div class="faq-a"><p>Both — equally. We build and own our AI products, and we build software, apps and AI for clients. Each side makes the other better.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Will the AI give wrong answers?<span class="plus">+</span></button><div class="faq-a"><p>Agents are trained only on information you approve, with guardrails. When unsure, they hand over to a human instead of guessing.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Which channels do agents work on?<span class="plus">+</span></button><div class="faq-a"><p>WhatsApp, Instagram DMs and website chat to start, with more channels via integrations. For WhatsApp automation at scale, we set up the official API with you.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">What does it cost?<span class="plus">+</span></button><div class="faq-a"><p>It depends on scope — you get a fixed quote in writing before work starts. Third-party usage (like Meta or AI APIs) is billed at actuals to your own accounts.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">How long to go live?<span class="plus">+</span></button><div class="faq-a"><p>A first agent or workflow is the usual starting point. Your exact timeline goes in the written scope — no invented guarantees.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Am I locked in?<span class="plus">+</span></button><div class="faq-a"><p>No. You own your data, leads and accounts. Start small, expand when it earns its place.</p></div></div>
   </div>
 </section>
 
@@ -391,7 +468,11 @@ footer{border-top:var(--border);padding:34px 0 40px;background:var(--cream)}
     <span class="sticker" style="bottom:30px;right:30px;color:var(--ink);transform:rotate(5deg)">Just build*</span>
     <h2>Let's build<br><span class="y it">something great.</span></h2>
     <p>Tell us what you're building — a product, an agent, an app — we'll show you the fastest honest path to live.</p>
-    <a class="btn" href="mailto:team@arkayatech.in?subject=Let%27s%20build%20with%20Arkaya">Start a project →</a>
+    <div class="cta-btns">
+      <a class="btn" href="mailto:team@arkayatech.in?subject=Start%20a%20project%20with%20Arkaya&amp;body=Hi%20Arkaya%20team%2C%0A%0AI%27m%20building%3A%20%0AWhat%20I%20need%20(product%20%2F%20agent%20%2F%20app%20%2F%20software)%3A%20%0AMy%20timeline%3A%20%0A%0A—%20">Start a project →</a>
+      <a class="btn alt" href="https://www.instagram.com/arkayatech" target="_blank" rel="noopener">Instagram ↗</a>
+      <a class="btn alt" href="https://www.linkedin.com/company/arkaya-technologies/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
     <a class="mail" href="mailto:team@arkayatech.in">team@arkayatech.in</a>
   </div>
 </section>
@@ -424,14 +505,79 @@ document.querySelectorAll('.faq-item').forEach(function(item){
   var q=item.querySelector('.faq-q'), a=item.querySelector('.faq-a');
   q.addEventListener('click',function(){
     var open=item.classList.contains('open');
-    document.querySelectorAll('.faq-item.open').forEach(function(o){o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight='0';});
-    if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';}
+    document.querySelectorAll('.faq-item.open').forEach(function(o){o.classList.remove('open');o.querySelector('.faq-q').setAttribute('aria-expanded','false');o.querySelector('.faq-a').style.maxHeight='0';});
+    if(!open){item.classList.add('open');q.setAttribute('aria-expanded','true');a.style.maxHeight=a.scrollHeight+'px';}
   });
 });
+// Interactive sample agent demo (sends nothing)
+(function(){
+  var DATA={
+    clinic:{who:'Clinic agent',qs:[
+      {q:'Do you have a slot tomorrow evening?',a:'Yes — tomorrow 6:30 PM and 7:15 PM are open. Shall I book 6:30 PM for you? Just share your name and number.',chips:['Lead saved','Slot offered','Follow-up scheduled']},
+      {q:'What is the consultation fee?',a:'The first consultation fee is shared by the clinic team — I can have them confirm it with your booking. Want me to reserve a slot meanwhile?',chips:['Lead saved','Question flagged for human']},
+      {q:'I need to reschedule my visit.',a:'No problem. I found your booking — the next open slots are tomorrow morning. Pick one and I will move it and send a reminder.',chips:['Booking updated','Reminder scheduled']}]},
+    salon:{who:'Salon agent',qs:[
+      {q:'Can I book a haircut this Saturday?',a:'Saturday 11 AM and 4 PM are available. I can hold 11 AM for you — name and number, please?',chips:['Lead saved','Slot held','Follow-up scheduled']},
+      {q:'Do you do bridal makeup?',a:'Yes, bridal packages are available. I will share the package details and check your date with the team right away.',chips:['Lead saved','Package enquiry flagged']},
+      {q:'How long does a keratin treatment take?',a:'Usually around 2–3 hours depending on hair length. Want me to book a free consultation first?',chips:['Lead saved','Consultation offered']}]},
+    coaching:{who:'Coaching agent',qs:[
+      {q:'When does the next batch start?',a:'The next batch starts soon and seats are limited. I can reserve your seat and share the full schedule — shall I?',chips:['Lead saved','Seat interest noted','Follow-up scheduled']},
+      {q:'Is there a demo class?',a:'Yes, a free demo class is available this week. I will book your spot and send the joining details.',chips:['Demo booked','Reminder scheduled']},
+      {q:'What is the course fee?',a:'Fees depend on the course and batch. I will have the counsellor share exact details and any current offers.',chips:['Lead saved','Counsellor follow-up']}]},
+    realestate:{who:'Real-estate agent',qs:[
+      {q:'Is the 3BHK still available?',a:'Yes, it is available. I can schedule a site visit this weekend and share the location and details now.',chips:['Lead saved','Visit offered','Follow-up scheduled']},
+      {q:'Can you share the price and floor plan?',a:'Sharing the brochure and floor plan right away. The team will confirm the latest pricing on a quick call.',chips:['Brochure sent (sample)','Lead qualified']},
+      {q:'I want a visit on Sunday.',a:'Sunday 11 AM works. I have noted it — the team will confirm and send directions before your visit.',chips:['Visit booked','Reminder scheduled']}]}
+  };
+  var thread=document.getElementById('demo-thread'),chipsEl=document.getElementById('demo-chips'),
+      whoEl=document.getElementById('demo-who'),qWrap=document.getElementById('demo-questions');
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var timers=[];
+  function clearTimers(){timers.forEach(clearTimeout);timers=[];}
+  function renderQuestions(key){
+    qWrap.innerHTML='';
+    DATA[key].qs.forEach(function(item){
+      var b=document.createElement('button');b.className='q-btn';b.textContent='“'+item.q+'”';
+      b.setAttribute('aria-label','Ask sample question: '+item.q);
+      b.addEventListener('click',function(){ask(key,item);});
+      qWrap.appendChild(b);
+    });
+  }
+  function ask(key,item){
+    clearTimers();chipsEl.innerHTML='';
+    thread.innerHTML='<div class="bubble me"></div>';thread.firstChild.textContent=item.q;
+    var typing=document.createElement('div');typing.className='typing';typing.setAttribute('aria-label','Agent is typing');
+    typing.innerHTML='<i></i><i></i><i></i>';thread.appendChild(typing);
+    timers.push(setTimeout(function(){
+      typing.remove();
+      var reply=document.createElement('div');reply.className='bubble';thread.appendChild(reply);
+      if(reduced){reply.textContent=item.a;showChips(item.chips);return;}
+      var i=0;var iv=setInterval(function(){reply.textContent=item.a.slice(0,++i);if(i>=item.a.length){clearInterval(iv);showChips(item.chips);}},14);
+      timers.push(iv);
+    },reduced?50:750));
+  }
+  function showChips(chips){
+    chips.forEach(function(c,i){
+      var sp=document.createElement('span');sp.textContent='✓ '+c;chipsEl.appendChild(sp);
+      timers.push(setTimeout(function(){sp.classList.add('on');},reduced?0:180*i));
+    });
+  }
+  document.querySelectorAll('.biz-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.biz-btn').forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      var key=btn.getAttribute('data-biz');whoEl.textContent=DATA[key].who;renderQuestions(key);
+      clearTimers();chipsEl.innerHTML='';
+      thread.innerHTML='<div class="bubble">Hi! Ask me anything a customer would — tap a question and watch.</div>';
+    });
+  });
+  renderQuestions('clinic');
+})();
 // Animations (graceful if GSAP CDN fails)
-if(window.gsap && window.ScrollTrigger){
+var REDUCED=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(window.gsap && window.ScrollTrigger && !REDUCED){
   gsap.registerPlugin(ScrollTrigger);
-  document.querySelectorAll('.reveal').forEach(function(el){
+  gsap.utils.toArray('.reveal').forEach(function(el){
     gsap.to(el,{opacity:1,y:0,duration:.85,ease:'power3.out',
       scrollTrigger:{trigger:el,start:'top 88%'}});
   });
@@ -439,7 +585,22 @@ if(window.gsap && window.ScrollTrigger){
   if(path){var len=path.getTotalLength();path.style.strokeDasharray=len;path.style.strokeDashoffset=len;
     gsap.to(path,{strokeDashoffset:0,duration:1,delay:.5,ease:'power2.out'});}
   gsap.to('.burst',{rotation:14,duration:1.6,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  document.querySelectorAll('.sticker').forEach(function(st,i){
+    gsap.to(st,{rotation:'+=3',duration:1.8+i*.17,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  });
+  gsap.to('.hero-visual',{y:-26,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1}});
   gsap.to('.shapes',{y:-12,duration:2.4,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  // Subtle tilt on tiles (desktop pointers only)
+  if(window.matchMedia('(pointer:fine)').matches){
+    document.querySelectorAll('.tile').forEach(function(tile){
+      tile.addEventListener('mousemove',function(e){
+        var r=tile.getBoundingClientRect();
+        var rx=((e.clientY-r.top)/r.height-.5)*-3, ry=((e.clientX-r.left)/r.width-.5)*3;
+        gsap.to(tile,{rotationX:rx,rotationY:ry,transformPerspective:900,duration:.4,ease:'power2.out'});
+      });
+      tile.addEventListener('mouseleave',function(){gsap.to(tile,{rotationX:0,rotationY:0,duration:.5,ease:'power2.out'});});
+    });
+  }
 }else{
   document.documentElement.classList.add('no-anim');
 }
