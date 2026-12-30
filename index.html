@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arkaya Technologies — One company. Every build.</title>
+<meta name="description" content="Arkaya Technologies is a product-based and service-based technology company. We build our own AI products — and we build software, apps and AI for clients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,800;1,900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFF6E9; --ink:#141310; --yellow:#FFD94D; --cobalt:#1D3FBF; --coral:#FF4A2D;
+  --mint:#BDEBD2; --lav:#D9C7FF; --pink:#FFC7E3; --white:#FFFDF7;
+  --radius:28px; --border:2.5px solid var(--ink);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:'Archivo',system-ui,sans-serif;overflow-x:hidden}
+::selection{background:var(--coral);color:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+h1,h2,h3{letter-spacing:-.02em;line-height:.98}
+.it{font-style:italic}
+.scribble{position:relative;display:inline-block}
+.scribble svg{position:absolute;left:0;bottom:-.12em;width:100%;height:.22em;overflow:visible}
+.scribble path{stroke:var(--coral);stroke-width:7;fill:none;stroke-linecap:round}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:var(--border);border-radius:999px;padding:7px 16px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--coral);border:2px solid var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;border:var(--border);border-radius:999px;padding:15px 28px;font-weight:900;font-size:17px;transition:transform .15s,box-shadow .15s;cursor:pointer;background:var(--white)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.btn.black{background:var(--ink);color:#fff}
+.btn.black:hover{box-shadow:5px 5px 0 var(--coral)}
+.tile{border:var(--border);border-radius:var(--radius);position:relative;transition:transform .2s,box-shadow .2s}
+.tile:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.sticker{position:absolute;background:var(--white);border:var(--border);border-radius:14px;padding:8px 14px;font-weight:900;font-size:13px;letter-spacing:.04em;text-transform:uppercase;transform:rotate(4deg);z-index:3;box-shadow:4px 4px 0 var(--ink)}
+.burst{position:absolute;background:var(--coral);color:#fff;border:var(--border);font-weight:900;text-transform:uppercase;font-size:13px;text-align:center;padding:34px 26px;z-index:3;width:148px;height:148px;display:grid;place-items:center;line-height:1.25;
+  clip-path:polygon(50% 0,61% 12%,76% 5%,79% 20%,95% 18%,90% 33%,100% 42%,90% 52%,98% 65%,85% 70%,88% 86%,73% 84%,68% 100%,54% 89%,40% 100%,34% 86%,18% 92%,16% 76%,0 72%,8% 58%,0 45%,12% 36%,6% 20%,22% 20%,28% 4%,42% 12%)}
+.arrow-doodle{position:absolute;z-index:2;pointer-events:none}
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(255,246,233,.92);backdrop-filter:blur(8px);border-bottom:var(--border)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1280px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:26px;letter-spacing:.14em}
+.logo .mark{width:38px;height:38px;background:var(--ink);color:var(--yellow);display:grid;place-items:center;border-radius:10px;font-size:22px;letter-spacing:0;transform:rotate(-4deg)}
+.logo small{display:block;font-size:9px;letter-spacing:.42em;font-weight:700}
+.logo .star{color:var(--coral)}
+.nav-links{display:flex;gap:30px;font-weight:800;font-size:16px}
+.nav-links a:hover{color:var(--coral)}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.nav-cta .btn{padding:11px 22px;font-size:15px;white-space:nowrap}
+@media(max-width:900px){.nav-links{display:none}.nav-cta .ghost{display:none}}
+/* HERO BENTO */
+.hero{padding:34px 0 10px}
+.hero-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:18px}
+.hero-main{background:var(--yellow);padding:44px 44px 190px;overflow:hidden;min-height:640px}
+.hero-chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.hero h1{font-size:clamp(52px,7.2vw,104px);font-weight:900}
+.hero-sub{font-size:clamp(18px,1.7vw,22px);font-weight:600;line-height:1.45;max-width:520px;margin:26px 0 32px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;max-width:54%}
+.hero-pills .chip{text-transform:none;letter-spacing:0;font-size:14px}
+.hero-visual{position:absolute;right:30px;bottom:34px;width:42%;max-width:410px}
+.dash{background:var(--white);border:var(--border);border-radius:20px;padding:16px;transform:rotate(2.5deg);box-shadow:8px 8px 0 rgba(20,19,16,.9)}
+.dash-head{display:flex;align-items:center;gap:7px;font-weight:900;font-size:13px;letter-spacing:.08em;margin-bottom:12px}
+.dash-head i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);display:inline-block}
+.dash-chart{background:linear-gradient(180deg,#EAF0FF,#fff);border:2px solid var(--ink);border-radius:14px;padding:10px}
+.dash-row{display:flex;gap:10px;margin-top:12px}
+.dash-stat{flex:1;border:2px solid var(--ink);border-radius:12px;padding:10px;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.shapes{position:absolute;left:-120px;bottom:-46px;display:flex;align-items:flex-end;gap:0}
+.knot{width:130px;height:130px;border:34px solid var(--cobalt);border-radius:46% 54% 58% 42%/52% 44% 56% 48%;transform:rotate(18deg)}
+.ball{width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#FF8A70,var(--coral) 65%);border:var(--border);margin-left:-26px}
+.pill3d{width:150px;height:86px;background:var(--ink);border-radius:999px;transform:rotate(-14deg);margin-left:-20px;display:grid;place-items:center;color:var(--yellow);font-size:34px}
+.hero-side{display:grid;grid-template-rows:1fr 1fr;gap:18px}
+.side-tile{padding:30px;overflow:hidden}
+.side-tile h3{font-size:clamp(30px,3vw,42px);font-weight:900;margin:14px 0 10px}
+.side-tile p{font-weight:600;font-size:16.5px;line-height:1.45}
+.side-tile .go{margin-top:18px;font-weight:900;display:inline-flex;gap:8px}
+.tile-products{background:var(--cobalt);color:#fff}
+.tile-products .chip{background:transparent;color:#fff;border-color:#fff}
+.tile-agents{background:var(--coral)}
+.chat{background:var(--white);border:var(--border);border-radius:18px;padding:16px;margin-top:18px}
+.chat .who{font-weight:900;font-size:13px;display:flex;justify-content:space-between}
+.chat .who span{color:#8a8578;font-weight:700}
+.bubble{background:#F1EDE3;border-radius:14px;padding:11px 14px;font-weight:600;font-size:15px;margin-top:10px;line-height:1.4}
+.bubble.me{background:var(--ink);color:#fff;margin-left:34px}
+@media(max-width:1020px){.hero-grid{grid-template-columns:1fr}.hero-visual{display:none}.hero-main{min-height:0;padding:34px 26px 40px}.hero-pills{max-width:100%}.burst{display:none}}
+/* MARQUEE */
+.marquee{background:var(--ink);color:#fff;border-top:var(--border);border-bottom:var(--border);overflow:hidden;padding:16px 0;margin:44px 0 30px;transform:rotate(-.6deg) scale(1.02)}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite;font-weight:900;font-size:24px;letter-spacing:.04em;white-space:nowrap}
+.marquee-track span{padding:0 18px}
+.marquee-track .y{color:var(--yellow)} .marquee-track .c{color:var(--coral)} .marquee-track .m{color:#7EE2B8} .marquee-track .l{color:var(--lav)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* SECTIONS */
+section{padding:84px 0 8px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.sec-head h2{font-size:clamp(40px,5.4vw,72px);font-weight:900}
+.sec-head p{font-size:19px;font-weight:600;line-height:1.5;max-width:460px}
+.eyebrow{font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:13px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--coral);display:inline-block}
+/* PILLARS */
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pillar{padding:42px;min-height:420px;overflow:hidden}
+.pillar .num{font-size:15px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+.pillar h3{font-size:clamp(38px,4.4vw,60px);font-weight:900;margin:16px 0 16px}
+.pillar p{font-size:18.5px;font-weight:600;line-height:1.55;max-width:480px}
+.pillar ul{list-style:none;margin-top:26px;display:grid;gap:0}
+.pillar li{border-top:2px solid rgba(20,19,16,.25);padding:14px 2px;font-weight:800;font-size:17px;display:flex;justify-content:space-between;gap:12px}
+.pillar li span{font-weight:600;opacity:.75;text-align:right}
+.p-products{background:var(--cobalt);color:#fff}
+.p-products li{border-top-color:rgba(255,255,255,.35)}
+.p-services{background:var(--pink)}
+@media(max-width:900px){.pillars{grid-template-columns:1fr}.pillar{padding:30px;min-height:0}}
+/* SERVICES BENTO */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.bento .tile{padding:32px;overflow:hidden}
+.bento h3{font-size:clamp(28px,3vw,40px);font-weight:900;margin:14px 0 12px}
+.bento p{font-weight:600;font-size:16.5px;line-height:1.5}
+.s-agents{grid-column:span 3;background:var(--coral)}
+.s-auto{grid-column:span 3;background:var(--mint)}
+.s-custom{grid-column:span 3;background:var(--lav)}
+.s-mobile{grid-column:span 3;background:var(--yellow)}
+.s-saas{grid-column:span 2;background:var(--cobalt);color:#fff}
+.s-llm{grid-column:span 2;background:var(--white)}
+.s-leads{grid-column:span 2;background:var(--pink)}
+.flow{display:flex;align-items:stretch;gap:8px;margin-top:24px;flex-wrap:wrap}
+.flow .step{background:var(--white);border:2px solid var(--ink);border-radius:14px;padding:12px 14px;font-weight:800;font-size:14px;flex:1;min-width:104px}
+.flow .step small{display:block;font-weight:600;opacity:.65;margin-top:3px}
+.flow .arr{align-self:center;font-weight:900;font-size:20px}
+.code{background:var(--ink);color:#E8E4D8;border-radius:16px;padding:18px 20px;margin-top:24px;font-family:'Space Grotesk',monospace;font-size:15px;line-height:1.75;overflow-x:auto}
+.code .k{color:#FF8A70}.code .f{color:var(--yellow)}.code .s{color:#7EE2B8}.code .bar{display:flex;gap:6px;margin-bottom:12px}
+.code .bar i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.phones{display:flex;gap:16px;margin-top:24px}
+.phone{width:128px;height:240px;background:var(--white);border:3px solid var(--ink);border-radius:26px;padding:14px 12px;transform:rotate(-4deg);box-shadow:6px 6px 0 var(--ink)}
+.phone.two{transform:rotate(4deg) translateY(14px)}
+.phone .notch{width:44px;height:6px;background:var(--ink);border-radius:99px;margin:0 auto 14px}
+.phone h4{font-size:15px;font-weight:900;line-height:1.25}
+.phone .bar-line{height:9px;border-radius:99px;background:#E7E0CF;margin-top:10px}
+.phone .bar-line.short{width:60%}
+.phone .ring{width:74px;height:74px;border-radius:50%;border:11px solid var(--cobalt);border-top-color:var(--coral);margin:16px auto 4px}
+.bars{display:flex;align-items:flex-end;gap:10px;height:120px;margin-top:26px}
+.bars i{flex:1;border:2px solid #fff;border-bottom:none;border-radius:8px 8px 0 0;background:linear-gradient(180deg,#7EE2B8,#2E7D5B)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.tags span{border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-weight:800;font-size:13px;background:var(--white)}
+@media(max-width:1020px){.bento{grid-template-columns:1fr 1fr}.s-agents,.s-auto,.s-custom,.s-mobile{grid-column:span 2}.s-saas,.s-llm,.s-leads{grid-column:span 1}}
+@media(max-width:640px){.bento{grid-template-columns:1fr}.bento .tile{grid-column:span 1!important;padding:26px}}
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step-card{padding:30px;min-height:250px}
+.step-card .n{font-size:52px;font-weight:900}
+.step-card h3{font-size:24px;font-weight:900;margin:12px 0 10px}
+.step-card p{font-weight:600;line-height:1.55;font-size:16px}
+.st1{background:var(--yellow)} .st2{background:var(--mint)} .st3{background:var(--lav)} .st4{background:var(--pink)}
+@media(max-width:1020px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+/* WHY */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why .tile{padding:28px;background:var(--white)}
+.why .ic{width:52px;height:52px;border:var(--border);border-radius:16px;display:grid;place-items:center;font-size:24px;font-weight:900;margin-bottom:16px}
+.why h3{font-size:21px;font-weight:900;margin-bottom:9px}
+.why p{font-weight:600;line-height:1.55;font-size:15.5px}
+@media(max-width:1020px){.why{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.why{grid-template-columns:1fr}}
+/* FAQ */
+.faq{max-width:860px}
+.faq-item{background:var(--white);border:var(--border);border-radius:20px;margin-bottom:14px;overflow:hidden}
+.faq-q{width:100%;background:none;border:none;font:inherit;font-weight:900;font-size:19px;text-align:left;padding:22px 26px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-q .plus{font-size:26px;transition:transform .25s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 26px 24px;font-weight:600;font-size:16.5px;line-height:1.6}
+/* CTA + FOOTER */
+.cta{background:var(--ink);color:#fff;border-radius:36px;padding:70px 44px;text-align:center;position:relative;overflow:hidden;margin-bottom:80px}
+.cta h2{font-size:clamp(42px,6.4vw,84px);font-weight:900}
+.cta h2 .y{color:var(--yellow)}
+.cta p{font-size:20px;font-weight:600;margin:22px auto 34px;max-width:560px;line-height:1.55;color:#E8E4D8}
+.cta .btn{background:var(--yellow);color:var(--ink);font-size:19px;padding:18px 36px}
+.cta .mail{display:block;margin-top:22px;font-weight:800;color:#B9B2A0}
+footer{border-top:var(--border);padding:34px 0 40px;background:var(--cream)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center;font-weight:700}
+.foot .links{display:flex;gap:26px;flex-wrap:wrap}
+.foot a:hover{color:var(--coral)}
+.reveal{opacity:0;transform:translateY(36px)}
+.no-anim .reveal{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top"><span class="mark">A</span><span>ARKAYA<span class="star">*</span><small>TECHNOLOGIES</small></span></a>
+    <div class="nav-links">
+      <a href="#products">Products</a><a href="#services">Services</a><a href="#how">How we work</a><a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn ghost" href="mailto:team@arkayatech.in?subject=Book%20a%20free%20call%20with%20Arkaya">Book a call</a>
+      <a class="btn black" href="mailto:team@arkayatech.in?subject=Let%27s%20build%20with%20Arkaya">Let's Build ↗</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero wrap" id="top">
+  <div class="hero-grid">
+    <div class="tile hero-main reveal">
+      <div class="burst" style="top:26px;right:30px;transform:rotate(8deg)">Products<br>we ship*</div>
+      <div class="hero-chips">
+        <span class="chip"><span class="dot"></span>Products + Services</span>
+        <span class="chip">Software studio — built in India</span>
+      </div>
+      <h1>One company.<br>Every <span class="it scribble">build.<svg viewBox="0 0 200 24" preserveAspectRatio="none"><path class="scribble-path" d="M4 16 C 60 6, 140 22, 196 10"/></svg></span><span style="color:var(--coral)">*</span></h1>
+      <p class="hero-sub">We design &amp; ship our own products — and build custom software, apps &amp; AI for ambitious teams. Product-based <em>and</em> service-based, under one roof.</p>
+      <div class="hero-ctas">
+        <a class="btn black" href="#products">Explore Products →</a>
+        <a class="btn" href="#services">See Services ↓</a>
+      </div>
+      <div class="hero-pills">
+        <span class="chip">Our Products</span>
+        <span class="chip">Client Services</span>
+        <span class="chip">AI · Web · Mobile · Cloud</span>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="dash">
+          <div class="dash-head"><i style="background:var(--coral)"></i><i style="background:var(--yellow)"></i><i style="background:#7EE2B8"></i>&nbsp;ARKAYA / STUDIO</div>
+          <div class="dash-chart">
+            <svg viewBox="0 0 320 110" width="100%"><polyline points="0,88 45,70 90,80 135,48 180,60 225,30 270,42 320,14" fill="none" stroke="#1D3FBF" stroke-width="5" stroke-linecap="round"/><polyline points="0,100 45,92 90,96 135,78 180,84 225,62 270,70 320,48" fill="none" stroke="#FF4A2D" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/></svg>
+          </div>
+          <div class="dash-row">
+            <div class="dash-stat" style="background:var(--yellow)">Products<br>in build</div>
+            <div class="dash-stat" style="background:var(--mint)">Client<br>work live</div>
+            <div class="dash-stat" style="background:var(--pink)">Agents<br>on duty</div>
+          </div>
+        </div>
+        <div class="shapes"><div class="knot"></div><div class="ball"></div><div class="pill3d">✳</div></div>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="tile side-tile tile-products reveal">
+        <span class="sticker" style="top:18px;right:18px;color:var(--ink)">Made by Arkaya*</span>
+        <span class="chip">Our Products →</span>
+        <h3>Tools people actually use.</h3>
+        <p>Our own AI products, designed, built and improved by us — in active development, shaped by real use.</p>
+        <a class="go" href="#products">View the product side →</a>
+      </div>
+      <div class="tile side-tile tile-agents reveal">
+        <span class="chip">AI Agents</span>
+        <h3>Your AI, on the job.</h3>
+        <div class="chat">
+          <div class="who">Arkaya Agent <span>sample</span></div>
+          <div class="bubble">Done — enquiry answered, details saved, follow-up scheduled. ✓</div>
+          <div class="bubble me">Perfect. Send me the summary.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<section class="wrap" id="products">
+  <div class="sec-head reveal">
+    <div><div class="eyebrow">Two engines</div><h2>Products <span class="it">&amp;</span> services.<br>Equal. Always.</h2></div>
+    <p>Most companies pick one. Arkaya runs both — our own products keep us sharp, client work keeps us honest. What we learn in one, we ship in the other.</p>
+  </div>
+  <div class="pillars">
+    <div class="tile pillar p-products reveal">
+      <span class="sticker" style="top:22px;right:22px;color:var(--ink)">We own it</span>
+      <div class="num">01 — Product-based</div>
+      <h3>Our Products.</h3>
+      <p>We design, build and own AI products — researched, tested and iterated by us, for real users. In active development right now; follow the build as it ships.</p>
+      <ul>
+        <li>AI products <span>agents &amp; assistants</span></li>
+        <li>SaaS platforms <span>tools for everyday work</span></li>
+        <li>Experiments &amp; internal IP <span>where the next product begins</span></li>
+      </ul>
+    </div>
+    <div class="tile pillar p-services reveal" id="services-anchor">
+      <span class="sticker" style="top:22px;right:22px">We build for you</span>
+      <div class="num">02 — Service-based</div>
+      <h3>Client Services.</h3>
+      <p>We partner with founders and teams to build custom software and AI — from first sketch to shipped product, full-stack and end-to-end.</p>
+      <ul>
+        <li>AI agents &amp; automation <span>replies, follow-ups, workflows</span></li>
+        <li>Custom software &amp; web <span>platforms, dashboards, tools</span></li>
+        <li>Mobile apps &amp; SaaS <span>MVP to scale</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="services">
+  <div class="sec-head reveal">
+    <div><div class="eyebrow">Client services</div><h2>What we build<br>for <span class="it">you.</span></h2></div>
+    <p>Seven ways teams work with Arkaya. Start with one — an agent, a workflow, an app — and expand when it earns its place.</p>
+  </div>
+  <div class="bento">
+    <div class="tile s-agents reveal">
+      <span class="sticker" style="top:20px;right:20px">Replies in seconds</span>
+      <span class="chip">AI Agents</span>
+      <h3>Your AI, on the job.</h3>
+      <p>Instant replies + automatic follow-ups on WhatsApp, Instagram and your website. Answers only from your approved details, books calls and visits, and hands over to a human the moment it should.</p>
+      <div class="tags"><span>Support</span><span>Sales</span><span>Bookings</span><span>Follow-ups</span></div>
+    </div>
+    <div class="tile s-auto reveal">
+      <span class="chip">Automation</span>
+      <h3>Busywork? <span class="it">Deleted.</span></h3>
+      <p>The repetitive work between your tools, done automatically — lead capture, reminders, reports, data entry, approvals.</p>
+      <div class="flow">
+        <div class="step">New lead<small>Form / CRM</small></div><span class="arr">→</span>
+        <div class="step">AI does it<small>Enrich + draft</small></div><span class="arr">→</span>
+        <div class="step">Automate<small>Sync + notify</small></div><span class="arr">→</span>
+        <div class="step">Done!<small>In your inbox</small></div>
+      </div>
+    </div>
+    <div class="tile s-custom reveal">
+      <span class="chip">Custom Software</span>
+      <h3>Built around <span class="it">you.</span></h3>
+      <p>Websites, dashboards and internal tools built around how your business actually runs — not templates.</p>
+      <div class="code"><div class="bar"><i style="background:var(--coral)"></i><i style="background:var(--yellow)"></i><i style="background:#7EE2B8"></i></div><span class="k">function</span> <span class="f">build</span>(idea) {<br>&nbsp;&nbsp;design()<br>&nbsp;&nbsp;develop()<br>&nbsp;&nbsp;<span class="s">deploy()</span><br>&nbsp;&nbsp;<span class="k">return</span> launch();<br>}</div>
+    </div>
+    <div class="tile s-mobile reveal">
+      <span class="chip">Mobile Apps</span>
+      <h3>In your pocket.</h3>
+      <p>iOS &amp; Android apps with a native feel — designed, built and shipped, from MVP to product.</p>
+      <div class="phones" aria-hidden="true">
+        <div class="phone"><div class="notch"></div><h4>Good morning.</h4><div class="bar-line"></div><div class="bar-line short"></div><div class="bar-line"></div><div class="ring"></div></div>
+        <div class="phone two"><div class="notch"></div><h4>Your goals</h4><div class="ring"></div><div class="bar-line"></div><div class="bar-line short"></div></div>
+      </div>
+    </div>
+    <div class="tile s-saas reveal">
+      <span class="chip" style="background:transparent;color:#fff;border-color:#fff">SaaS</span>
+      <h3>Scale without chaos.</h3>
+      <p>Multi-user platforms with billing, dashboards and teams — built to grow with you.</p>
+      <div class="bars" aria-hidden="true"><i style="height:34%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:66%"></i><i style="height:58%"></i><i style="height:84%"></i><i style="height:100%"></i></div>
+    </div>
+    <div class="tile s-llm reveal">
+      <span class="chip">AI / LLM Integration</span>
+      <h3>AI inside your product.</h3>
+      <p>Chat, search over your documents, drafting and classification — added to what you already run, with guardrails.</p>
+      <div class="tags"><span>Chat</span><span>Search</span><span>Drafting</span></div>
+    </div>
+    <div class="tile s-leads reveal">
+      <span class="chip">Sales &amp; Lead Systems</span>
+      <h3>No lead left behind.</h3>
+      <p>Every enquiry captured, qualified, followed up and tracked in one place — never lost in a chat thread.</p>
+      <div class="tags"><span>Capture</span><span>Qualify</span><span>Follow up</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="how">
+  <div class="sec-head reveal">
+    <div><div class="eyebrow">How we work</div><h2>First call →<br>live <span class="it">build.</span></h2></div>
+    <p>Product thinking, service rigour. A simple path, honest timelines in writing, and you approve before anything faces your customers.</p>
+  </div>
+  <div class="steps">
+    <div class="tile step-card st1 reveal"><div class="n">01</div><h3>Free call</h3><p>We look at what you're building and where it leaks — replies, follow-ups, manual work. You leave with a plan either way.</p></div>
+    <div class="tile step-card st2 reveal"><div class="n">02</div><h3>Your answers</h3><p>You approve the details: services, prices, timings, FAQs, scope. We only build from what you sign off.</p></div>
+    <div class="tile step-card st3 reveal"><div class="n">03</div><h3>Build &amp; test</h3><p>We design, engineer and connect everything — then try to break it together before any customer sees it.</p></div>
+    <div class="tile step-card st4 reveal"><div class="n">04</div><h3>Live &amp; looked after</h3><p>It ships. We review, fix weak spots and keep improving — like we do for our own products.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sec-head reveal">
+    <div><div class="eyebrow">Why Arkaya</div><h2>Straight answers,<br>no <span class="it">hype.</span></h2></div>
+  </div>
+  <div class="why">
+    <div class="tile reveal"><div class="ic" style="background:var(--yellow)">✳</div><h3>Product-first mindset</h3><p>We learn by building our own products — then bring that standard to your build.</p></div>
+    <div class="tile reveal"><div class="ic" style="background:var(--mint)">↗</div><h3>Human handoff built in</h3><p>Our agents never trap your customer. Unsure means a human takes over.</p></div>
+    <div class="tile reveal"><div class="ic" style="background:var(--lav)">⬢</div><h3>Your data, your accounts</h3><p>Leads, conversations and code belong to you. No lock-in games.</p></div>
+    <div class="tile reveal"><div class="ic" style="background:var(--pink)">✓</div><h3>No fake promises</h3><p>We won't guarantee clients or rankings. We build the system that replies, follows up and books.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="faq">
+  <div class="sec-head reveal">
+    <div><div class="eyebrow">FAQ</div><h2>Asked a lot.<br>Answered <span class="it">straight.</span></h2></div>
+  </div>
+  <div class="faq">
+    <div class="faq-item reveal"><button class="faq-q">Are you product-based or service-based?<span class="plus">+</span></button><div class="faq-a"><p>Both — equally. We build and own our AI products, and we build software, apps and AI for clients. Each side makes the other better.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Will the AI give wrong answers?<span class="plus">+</span></button><div class="faq-a"><p>Agents are trained only on information you approve, with guardrails. When unsure, they hand over to a human instead of guessing.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Which channels do agents work on?<span class="plus">+</span></button><div class="faq-a"><p>WhatsApp, Instagram DMs and website chat to start, with more channels via integrations. For WhatsApp automation at scale, we set up the official API with you.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">What does it cost?<span class="plus">+</span></button><div class="faq-a"><p>It depends on scope — you get a fixed quote in writing before work starts. Third-party usage (like Meta or AI APIs) is billed at actuals to your own accounts.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">How long to go live?<span class="plus">+</span></button><div class="faq-a"><p>A first agent or workflow is the usual starting point. Your exact timeline goes in the written scope — no invented guarantees.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q">Am I locked in?<span class="plus">+</span></button><div class="faq-a"><p>No. You own your data, leads and accounts. Start small, expand when it earns its place.</p></div></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="cta reveal">
+    <span class="sticker" style="top:26px;left:30px;color:var(--ink);transform:rotate(-5deg)">No templates. No fluff.</span>
+    <span class="sticker" style="bottom:30px;right:30px;color:var(--ink);transform:rotate(5deg)">Just build*</span>
+    <h2>Let's build<br><span class="y it">something great.</span></h2>
+    <p>Tell us what you're building — a product, an agent, an app — we'll show you the fastest honest path to live.</p>
+    <a class="btn" href="mailto:team@arkayatech.in?subject=Let%27s%20build%20with%20Arkaya">Start a project →</a>
+    <a class="mail" href="mailto:team@arkayatech.in">team@arkayatech.in</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Arkaya Technologies — One company. Every build.</span>
+    <div class="links">
+      <a href="#products">Products</a><a href="#services">Services</a><a href="#how">How we work</a><a href="#faq">FAQ</a>
+      <a href="https://www.linkedin.com/company/arkaya-technologies/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://www.instagram.com/arkayatech" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="mailto:team@arkayatech.in">team@arkayatech.in</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+// Marquee content (duplicated for seamless loop)
+(function(){
+  var items=['AI AGENTS','AUTOMATION','CUSTOM SOFTWARE','MOBILE APPS','SAAS','AI INTEGRATION','LEAD SYSTEMS'];
+  var cls=['y','c','m','l'];
+  var html='';
+  for(var r=0;r<2;r++){ items.forEach(function(t,i){ html+='<span class="'+cls[i%4]+'">'+t+'</span><span>✳</span>'; }); }
+  document.getElementById('marquee').innerHTML=html;
+})();
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(function(item){
+  var q=item.querySelector('.faq-q'), a=item.querySelector('.faq-a');
+  q.addEventListener('click',function(){
+    var open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(o){o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight='0';});
+    if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';}
+  });
+});
+// Animations (graceful if GSAP CDN fails)
+if(window.gsap && window.ScrollTrigger){
+  gsap.registerPlugin(ScrollTrigger);
+  document.querySelectorAll('.reveal').forEach(function(el){
+    gsap.to(el,{opacity:1,y:0,duration:.85,ease:'power3.out',
+      scrollTrigger:{trigger:el,start:'top 88%'}});
+  });
+  var path=document.querySelector('.scribble-path');
+  if(path){var len=path.getTotalLength();path.style.strokeDasharray=len;path.style.strokeDashoffset=len;
+    gsap.to(path,{strokeDashoffset:0,duration:1,delay:.5,ease:'power2.out'});}
+  gsap.to('.burst',{rotation:14,duration:1.6,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  gsap.to('.shapes',{y:-12,duration:2.4,yoyo:true,repeat:-1,ease:'sine.inOut'});
+}else{
+  document.documentElement.classList.add('no-anim');
+}
+</script>
+</body>
+</html>
