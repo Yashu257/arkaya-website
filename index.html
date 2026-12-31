@@ -394,34 +394,67 @@ h1 .chip svg{width:.62em;height:.62em}
 .about-block p b{color:var(--ink)}
 .about-points{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
 .about-points span{font-size:13px;font-weight:800;border:1.5px solid var(--ink);border-radius:999px;padding:7px 14px}
-/* CONTACT FORM */
-.contact-shell{margin-top:52px;background:var(--yellow);border:1.5px solid var(--ink);border-radius:36px;padding:18px;display:grid;grid-template-columns:1fr 1.25fr;gap:18px}
-.contact-copy{padding:36px}
-.contact-copy h3{font-size:34px;letter-spacing:-.02em;line-height:1.1}
-.contact-copy p{line-height:1.6;font-weight:500;opacity:.82;margin-top:16px;font-size:15.5px}
-.contact-copy .c-lines{margin-top:28px;display:grid;gap:12px;font-weight:800;font-size:15.5px}
-.contact-copy .c-lines a{text-decoration:underline;text-underline-offset:4px}
-.contact-form{background:var(--white);border:1.5px solid var(--ink);border-radius:26px;padding:34px}
+/* CONTACT FORM — premium bento */
+.contact-shell{margin-top:52px;position:relative;background:linear-gradient(135deg,#fff8dc 0%,var(--yellow) 46%,#ffe98a 100%);border:1.5px solid var(--ink);border-radius:40px;padding:20px;display:grid;grid-template-columns:.95fr 1.15fr;gap:20px;overflow:hidden;box-shadow:0 24px 60px rgba(17,17,16,.12)}
+.contact-shell::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(17,17,16,.14) 1.2px,transparent 1.3px);background-size:22px 22px;opacity:.35;pointer-events:none}
+.contact-shell>*{position:relative;z-index:1}
+.contact-copy{padding:28px 24px 24px;display:flex;flex-direction:column;gap:18px}
+.contact-kicker{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:var(--ink);color:#fff;border-radius:999px;padding:8px 14px;font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.contact-kicker i{width:8px;height:8px;border-radius:50%;background:#25d366;display:block}
+.contact-copy h3{font-size:42px;letter-spacing:-.035em;line-height:.98}
+.contact-copy h3 .it{color:var(--cobalt)}
+.contact-copy>p{line-height:1.6;font-weight:550;opacity:.82;font-size:15.5px;max-width:460px}
+.chat-card{background:var(--ink);color:#fff;border:1.5px solid var(--ink);border-radius:26px;padding:18px;transform:rotate(-1.2deg);box-shadow:10px 12px 0 rgba(17,17,16,.16)}
+.chat-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.chat-ava{width:38px;height:38px;border-radius:13px;background:var(--cream);display:grid;place-items:center;flex:none}
+.chat-ava .mark-a{width:30px;height:25px}
+.chat-top b{font-size:14.5px;display:block}.chat-top span{font-size:12px;color:rgba(255,255,255,.62);font-weight:600}
+.chat-sample{margin-left:auto;background:var(--yellow);color:var(--ink);font-size:10.5px;font-weight:900;letter-spacing:.1em;padding:6px 9px;border-radius:999px}
+.bubble{max-width:88%;padding:11px 14px;border-radius:18px;font-size:14px;line-height:1.45;font-weight:550;margin-top:9px}
+.bubble.me{background:#fff;color:var(--ink);border-bottom-left-radius:6px}
+.bubble.agent{background:#25d366;color:var(--ink);margin-left:auto;border-bottom-right-radius:6px}
+.chat-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chat-chips span{font-size:11.5px;font-weight:850;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:6px 10px}
+.c-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:start}
+.step{background:rgba(255,255,255,.72);border:1.5px solid var(--ink);border-radius:18px;padding:13px;min-height:96px}
+.step b{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;margin-bottom:8px}
+.step:nth-child(1) b{background:var(--coral);color:#fff}.step:nth-child(2) b{background:var(--cobalt);color:#fff}.step:nth-child(3) b{background:var(--mint)}
+.step span{font-size:13px;font-weight:800;line-height:1.35;display:block}
+.contact-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.contact-card{background:#fff;border:1.5px solid var(--ink);border-radius:18px;padding:14px 16px;font-weight:850;font-size:14px;display:flex;flex-direction:column;gap:3px;transition:transform .18s,box-shadow .18s}
+.contact-card:hover{transform:translateY(-2px);box-shadow:0 7px 0 rgba(17,17,16,.9)}
+.contact-card small{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:900}
+.contact-form{background:var(--white);border:1.5px solid var(--ink);border-radius:30px;padding:32px;box-shadow:12px 14px 0 rgba(17,17,16,.14)}
+.form-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:22px}
+.form-head h3{font-size:26px;letter-spacing:-.025em;line-height:1.1}
+.form-head p{color:var(--muted);font-size:14px;font-weight:550;line-height:1.5;margin-top:7px}
+.form-badge{flex:none;background:var(--lav);border:1.5px solid var(--ink);border-radius:999px;padding:8px 12px;font-size:12px;font-weight:900;transform:rotate(2deg)}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .field{display:grid;gap:8px}
 .field.full{grid-column:1/-1}
-.field label{font-size:13px;font-weight:800;letter-spacing:.04em}
+.field label{font-size:13px;font-weight:850;letter-spacing:.03em}
 .field label .req{color:var(--coral)}
-.field input,.field select,.field textarea{font-family:inherit;font-size:16px;font-weight:500;color:var(--ink);background:var(--cream);border:1.5px solid var(--ink);border-radius:14px;padding:14px 16px;width:100%;min-height:52px}
-.field textarea{min-height:110px;resize:vertical;line-height:1.5}
-.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid var(--cobalt);outline-offset:1px;background:var(--white)}
+.field input,.field select,.field textarea{font-family:inherit;font-size:16px;font-weight:550;color:var(--ink);background:#fbf8ef;border:1.5px solid #d8d2c2;border-radius:16px;padding:14px 16px;width:100%;min-height:54px;transition:border-color .18s,box-shadow .18s,background .18s}
+.field textarea{min-height:118px;resize:vertical;line-height:1.5}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ink);background:var(--white);box-shadow:0 0 0 4px rgba(36,64,224,.16)}
 .form-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.form-actions .btn{justify-content:center;min-height:56px;font-size:16px}
+.form-actions .btn{justify-content:center;min-height:58px;font-size:16px;flex:1}
 .btn-wa{background:#25d366;color:var(--ink)}
-.form-note{margin-top:16px;font-size:13.5px;line-height:1.55;color:var(--muted);font-weight:500}
+.trust-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.trust-row span{background:var(--cream);border:1.5px solid var(--line);border-radius:999px;padding:7px 11px;font-size:12.5px;font-weight:800}
+.form-note{margin-top:14px;font-size:13px;line-height:1.55;color:var(--muted);font-weight:500}
 .form-error{display:none;margin-top:16px;background:#ffe3de;border:1.5px solid var(--coral);border-radius:14px;padding:13px 16px;font-weight:700;font-size:14.5px}
 .form-error.on{display:block}
+@media(max-width:900px){.contact-shell{grid-template-columns:1fr}.contact-copy{padding:22px 14px 4px}}
 @media(max-width:680px){
-  .about-grid,.contact-shell{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
   .company-card,.about-block{padding:28px 24px}
-  .contact-shell{padding:12px;border-radius:30px;margin-top:38px}
-  .contact-copy{padding:26px 20px 8px}.contact-copy h3{font-size:28px}
-  .contact-form{padding:26px 20px;border-radius:22px}
+  .contact-shell{padding:12px;border-radius:32px;margin-top:38px;gap:14px}
+  .contact-copy h3{font-size:34px}
+  .chat-card{transform:none}
+  .c-steps{grid-template-columns:1fr 1fr 1fr;gap:8px}.step{padding:11px}.step span{font-size:12px}
+  .contact-cards{grid-template-columns:1fr}
+  .contact-form{padding:24px 18px;border-radius:24px;box-shadow:none}
   .form-grid{grid-template-columns:1fr}
   .form-actions{flex-direction:column}
   .form-actions .btn{width:100%}
@@ -905,14 +938,23 @@ footer{padding:56px 0 44px}
   </div>
   <div class="contact-shell reveal">
     <div class="contact-copy">
-      <h3>One form.<br>Zero blank-page stress.</h3>
+      <span class="contact-kicker"><i></i> Start a project</span>
+      <h3>One form.<br><span class="it">Zero blank-page</span> stress.</h3>
       <p>Tell us the problem — an agent, an app, automation, a product. We'll reply with honest next steps, a fixed quote path, and a timeline in writing.</p>
-      <div class="c-lines">
-        <span>WhatsApp — <a href="https://wa.me/918074997317?text=Hi%20Arkaya%2C%20I%20want%20to%20know%20about%20your%20services" target="_blank" rel="noopener">chat now ↗</a></span>
-        <span>Email — <a href="mailto:team@arkayatech.in">team@arkayatech.in</a></span>
+      <div class="chat-card" aria-label="Sample agent chat">
+        <div class="chat-top"><span class="chat-ava"><span class="mark-a"></span></span><span><b>Arkaya agent</b><span>Replies, follow-ups, bookings</span></span><span class="chat-sample">SAMPLE</span></div>
+        <div class="bubble me">Hi, I need help answering enquiries faster.</div>
+        <div class="bubble agent">Got it — tell me about your business and we'll map the fastest honest path.</div>
+        <div class="chat-chips"><span>✓ Lead saved</span><span>✓ Follow-up ready</span><span>✓ Human handoff</span></div>
+      </div>
+      <div class="c-steps"><div class="step"><b>1</b><span>Tell us the problem</span></div><div class="step"><b>2</b><span>We reply with next steps</span></div><div class="step"><b>3</b><span>Fixed quote + timeline</span></div></div>
+      <div class="contact-cards">
+        <a class="contact-card" href="https://wa.me/918074997317?text=Hi%20Arkaya%2C%20I%20want%20to%20know%20about%20your%20services" target="_blank" rel="noopener"><small>WhatsApp</small>Chat now ↗</a>
+        <a class="contact-card" href="mailto:team@arkayatech.in"><small>Email</small>team@arkayatech.in</a>
       </div>
     </div>
     <form class="contact-form" id="inquiry-form" novalidate>
+      <div class="form-head"><div><h3>Quick project brief</h3><p>Five fields. No account, no spam — it opens in WhatsApp or email.</p></div><span class="form-badge">✦ Start here</span></div>
       <div class="form-grid">
         <div class="field"><label for="f-name">Your name <span class="req">*</span></label>
           <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="e.g. Priya Sharma"></div>
@@ -940,6 +982,7 @@ footer{padding:56px 0 44px}
         <button class="btn btn-wa" type="submit">Send on WhatsApp →</button>
         <button class="btn" type="button" id="inquiry-email">Email instead</button>
       </div>
+      <div class="trust-row"><span>✓ Fixed quote path</span><span>✓ Timeline in writing</span><span>✓ No spam</span></div>
       <p class="form-note">This form opens WhatsApp or your email app with your details pre-filled — nothing is stored on this website, and nothing sends until you press send there.</p>
     </form>
   </div>
