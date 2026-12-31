@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arkaya Technologies — Products we ship. Services that sell.</title>
-<meta name="description" content="Arkaya Technologies is product-based and service-based: we design and ship our own AI products, and build AI agents, automation, custom software, mobile apps and SaaS for ambitious teams.">
-<meta property="og:title" content="Arkaya Technologies — Products we ship. Services that sell.">
+<title>Arkaya Technologies — Products we ship. Services that reply, follow up, and book.</title>
+<meta name="description" content="Arkaya Technologies is product-based and service-based: we design and ship our own AI products, and build AI agents, automation, custom software, mobile apps and SaaS for clinics, salons, coaching institutes, real-estate teams and founders.">
+<meta property="og:title" content="Arkaya Technologies — Products we ship. Services that reply, follow up, and book.">
 <meta property="og:description" content="Product-based + service-based. AI agents, automation, custom software, mobile apps and SaaS — built in India.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arkaya-website.onrender.com/">
@@ -128,7 +128,13 @@ h2{font-size:clamp(38px,5.2vw,66px);line-height:1.02;letter-spacing:-.032em;font
 .services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:52px}
 .svc{border:1.5px solid var(--ink);border-radius:var(--radius);padding:30px;min-height:250px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;background:var(--white)}
 .svc:hover{transform:translateY(-5px);box-shadow:0 10px 0 rgba(17,17,16,.9)}
-.svc .icon{width:52px;height:52px;border-radius:16px;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:24px;font-weight:900;margin-bottom:20px}
+.svc .icon{width:52px;height:52px;border-radius:16px;border:1.5px solid var(--ink);display:grid;place-items:center;margin-bottom:20px}
+.svc .icon svg{width:26px;height:26px}
+.why-card .icon svg{width:24px;height:24px}
+.pill i svg{width:72%;height:72%}
+h1 .chip svg{width:.62em;height:.62em}
+.biz-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.biz-btn svg{width:18px;height:18px;flex:none}
 .svc h3{font-size:24px;letter-spacing:-.02em;line-height:1.15}
 .svc p{color:var(--muted);line-height:1.55;margin-top:10px;font-size:15px;font-weight:500}
 .svc .chips{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;gap:7px}
@@ -166,7 +172,7 @@ h2{font-size:clamp(38px,5.2vw,66px);line-height:1.02;letter-spacing:-.032em;font
 .step p{line-height:1.55;font-weight:500;opacity:.82;font-size:15px}
 .why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:52px}
 .why-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:0 2px 14px rgba(0,0,0,.03)}
-.why-card .icon{width:48px;height:48px;border-radius:14px;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:21px;font-weight:900;margin-bottom:18px}
+.why-card .icon{width:48px;height:48px;border-radius:14px;border:1.5px solid var(--ink);display:grid;place-items:center;margin-bottom:18px}
 .why-card h3{font-size:20px;letter-spacing:-.02em;line-height:1.2}
 .why-card p{color:var(--muted);line-height:1.55;margin-top:9px;font-size:14.5px;font-weight:500}
 /* FAQ */
@@ -315,8 +321,8 @@ footer{padding:56px 0 44px}
 <section class="hero">
   <div class="wrap">
     <span class="hero-badge"><span class="dot"></span> Product-based + service-based studio</span>
-    <h1>Products we <span class="chip chip-y" aria-hidden="true">✳</span> ship.<br>Services that <span class="it">sell.</span> <span class="chip chip-c" aria-hidden="true">↗</span></h1>
-    <p class="hero-sub">Arkaya designs and ships <strong>our own AI products</strong> — and builds <strong>AI agents, automation, apps and software</strong> for ambitious teams. One studio, both engines.</p>
+    <h1>Products we <span class="chip chip-y" aria-hidden="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="m4.2 7.5 15.6 9"/><path d="m19.8 7.5-15.6 9"/></svg></span> ship.<br>Services that <span class="it">reply, follow up, and book.</span> <span class="chip chip-c" aria-hidden="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span></h1>
+    <p class="hero-sub">Arkaya designs and ships <strong>our own AI products</strong> — and builds <strong>AI agents, automation, apps and software</strong> for clinics, salons, coaching institutes, real-estate teams — and founders building products. One studio, both engines.</p>
     <div class="hero-ctas">
       <a class="btn btn-black" href="mailto:team@arkayatech.in?subject=Start%20a%20project%20with%20Arkaya&amp;body=Hi%20Arkaya%2C%0A%0AI%27m%20building%3A%20%0AI%20need%20help%20with%3A%20%0A">Start a project →</a>
       <a class="btn" href="#demo">Try the agent ↓</a>
@@ -329,7 +335,7 @@ footer{padding:56px 0 44px}
       <div class="phone-screen">
         <div class="notch"></div>
         <div class="p-label">AI Agent · Sample</div>
-        <div class="p-title">Your AI,<br>on the job.</div>
+        <div class="p-title">Answered in<br>seconds.</div>
         <div class="bubble"><div class="who">Customer</div>Do you have a slot tomorrow evening?</div>
         <div class="bubble me">Yes — 6:30 PM is open. Shall I book it for you?</div>
         <div class="owner-row"><span>✓ Lead saved</span><span>✓ Follow-up set</span></div>
@@ -339,7 +345,7 @@ footer{padding:56px 0 44px}
       <div class="dash-head"><i style="background:var(--coral)"></i><i style="background:var(--yellow)"></i><i style="background:#22c55e"></i>&nbsp;ARKAYA / STUDIO</div>
       <div class="dash-body">
         <h3>One company.<br>Every <span class="it">build.</span></h3>
-        <p>Our products keep us sharp. Client work keeps us honest. What we learn in one, we ship in the other.</p>
+        <p>Our products are in build and testing. Our services help businesses answer every enquiry — day or night.</p>
         <div class="bars" aria-hidden="true">
           <i style="height:34%;background:var(--mint)"></i><i style="height:52%;background:var(--yellow)"></i><i style="height:44%;background:var(--pink)"></i><i style="height:68%;background:var(--lav)"></i><i style="height:60%;background:var(--coral)"></i><i style="height:86%;background:var(--cobalt)"></i><i style="height:100%;background:var(--ink)"></i>
         </div>
@@ -352,7 +358,7 @@ footer{padding:56px 0 44px}
     </div>
     <div class="card mini-app tilt-r parallax" data-speed="24">
       <div class="p-label">Mobile Apps</div>
-      <div class="p-title">In your<br>pocket.</div>
+      <div class="p-title">Your app, in<br>their pocket.</div>
       <div class="ring" aria-hidden="true"><b>Goals</b></div>
       <div class="skel" style="width:82%"></div><div class="skel" style="width:58%"></div>
       <div class="owner-row"><span style="background:var(--yellow)">iOS</span><span style="background:var(--lav)">Android</span><span style="background:var(--pink)">MVP → product</span></div>
@@ -368,7 +374,7 @@ footer{padding:56px 0 44px}
   <div class="sec-head reveal">
     <div><div class="eyebrow">The problem</div>
     <h2>Enquiries took hours to answer. <span class="it">Now it's instant.</span></h2></div>
-    <p>Most deals are not lost. They are forgotten — buried in a chat thread, answered too late, followed up never. Arkaya fixes the leak.</p>
+    <p>Most deals are not lost. They are forgotten — buried in a chat thread, answered too late, never followed up. Arkaya fixes the leak.</p>
   </div>
   <div class="problem-grid">
     <article class="pcard bg-coral reveal"><span class="tag">11:47 PM</span><h3>The enquiry that waited till morning.</h3><p>A customer asks at night. By morning, they have already booked with whoever replied first.</p><div class="bubble"><div class="who">Agent · sample</div>Booked for tomorrow 6:30 PM ✓ Reminder scheduled.</div></article>
@@ -381,11 +387,11 @@ footer{padding:56px 0 44px}
 <section class="wrap sec center">
   <div class="eyebrow reveal">Why Arkaya</div>
   <p class="studio-h reveal">One studio for
-    <span class="pill" style="background:var(--yellow)"><i>✳</i>Products</span>
-    <span class="pill" style="background:var(--pink)"><i>↗</i>Agents</span>
-    <span class="pill" style="background:var(--mint)"><i>▣</i>Apps</span>
-    <span class="pill" style="background:var(--lav)"><i>⚙</i>Automation</span>
-    and <span class="pill" style="background:var(--cobalt);color:#fff"><i style="background:#fff;color:var(--ink)">S</i>SaaS</span>
+    <span class="pill" style="background:var(--yellow)"><i><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg></i>Products</span>
+    <span class="pill" style="background:var(--pink)"><i><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></i>Agents</span>
+    <span class="pill" style="background:var(--mint)"><i><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></i>Apps</span>
+    <span class="pill" style="background:var(--lav)"><i><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></i>Automation</span>
+    and <span class="pill" style="background:var(--cobalt);color:#fff"><i style="background:#fff;color:var(--ink)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></svg></i>SaaS</span>
     — all your needs.</p>
 </section>
 
@@ -398,8 +404,8 @@ footer{padding:56px 0 44px}
   </div>
   <div class="pillars">
     <article class="pillar p-blue reveal"><span class="sticker">We own it</span><div class="num">01 — Product-based</div><h3>Our Products.</h3>
-      <p>We design, build and own AI products — researched, tested and iterated by us, for real users. In active development right now; follow the build as it ships.</p>
-      <ul><li>AI products <span>agents &amp; assistants</span></li><li>SaaS platforms <span>tools for everyday work</span></li><li>Experiments &amp; internal IP <span>where the next product begins</span></li></ul>
+      <p>We design, build and own AI products — researched, tested and iterated by us, for real users. Current focus: agent platforms and SaaS tools, in build and testing now.</p>
+      <ul><li>AI agent platform <span>status: in build</span></li><li>SaaS tools <span>status: in testing</span></li><li>Internal IP <span>reusable engines &amp; experiments</span></li></ul>
     </article>
     <article class="pillar p-pink reveal"><span class="sticker">We build for you</span><div class="num">02 — Service-based</div><h3>Client Services.</h3>
       <p>We partner with founders and teams to build custom software and AI — from first sketch to shipped product, full-stack and end-to-end.</p>
@@ -416,14 +422,14 @@ footer{padding:56px 0 44px}
     <p>Seven ways teams work with Arkaya. Start with one — an agent, a workflow, an app — and expand when it earns its place.</p>
   </div>
   <div class="services">
-    <article class="svc reveal"><div class="icon" style="background:var(--coral);color:#fff">↗</div><h3>Your AI, on the job.</h3><p>Instant replies + automatic follow-ups on WhatsApp, Instagram and your website. Answers only from your approved details, books calls and visits, hands over to a human the moment it should.</p><div class="chips"><span>Support</span><span>Sales</span><span>Bookings</span><span>Follow-ups</span></div></article>
-    <article class="svc reveal"><div class="icon" style="background:var(--mint)">⚙</div><h3>Busywork? <span class="it">Deleted.</span></h3><p>The repetitive work between your tools, done automatically — lead capture, reminders, reports, data entry, approvals.</p><div class="chips"><span>Workflows</span><span>Integrations</span><span>Reports</span></div></article>
-    <article class="svc reveal"><div class="icon" style="background:var(--lav)">&lt;/&gt;</div><h3>Built around you.</h3><p>Websites, dashboards and internal tools built around how your business actually runs — not templates.</p><div class="chips"><span>Websites</span><span>Dashboards</span><span>Internal tools</span></div></article>
-    <article class="svc reveal"><div class="icon" style="background:var(--yellow)">▣</div><h3>In your pocket.</h3><p>iOS &amp; Android apps with a native feel — designed, built and shipped, from MVP to product.</p><div class="chips"><span>iOS</span><span>Android</span><span>MVP</span></div></article>
-    <article class="svc reveal"><div class="icon" style="background:var(--cobalt);color:#fff">S</div><h3>Scale without chaos.</h3><p>Multi-user platforms with billing, dashboards and teams — built to grow with you.</p><div class="chips"><span>Platforms</span><span>Billing</span><span>Teams</span></div></article>
-    <article class="svc reveal"><div class="icon" style="background:var(--pink)">✳</div><h3>AI inside your product.</h3><p>Chat, search over your documents, drafting and classification — added to what you already run, with guardrails.</p><div class="chips"><span>Chat</span><span>Search</span><span>Drafting</span></div></article>
-    <article class="svc reveal"><div class="icon" style="background:var(--mint)">◎</div><h3>No lead left behind.</h3><p>Every enquiry captured, qualified, followed up and tracked in one place — never lost in a chat thread.</p><div class="chips"><span>Capture</span><span>Qualify</span><span>Follow up</span></div></article>
-    <article class="svc reveal" style="background:var(--ink);color:#fff"><div class="icon" style="background:var(--yellow)">→</div><h3>Not sure where to start?</h3><p style="color:rgba(255,255,255,.7)">Tell us what you are building. We will show you the fastest honest path to live.</p><div class="chips"><span><a href="mailto:team@arkayatech.in?subject=Start%20a%20project%20with%20Arkaya">team@arkayatech.in</a></span></div></article>
+    <article class="svc reveal"><div class="icon" style="background:var(--coral);color:#fff"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></div><h3>Your AI, on the job.</h3><p>Instant replies + automatic follow-ups on WhatsApp, Instagram and your website. Answers only from your approved details, books calls and visits, hands over to a human the moment it's unsure.</p><div class="chips"><span>Support</span><span>Sales</span><span>Bookings</span><span>Follow-ups</span></div></article>
+    <article class="svc reveal"><div class="icon" style="background:var(--mint)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></div><h3>Busywork? <span class="it">Deleted.</span></h3><p>The repetitive work between your tools, done automatically — lead capture, reminders, reports, data entry, approvals.</p><div class="chips"><span>Workflows</span><span>Integrations</span><span>Reports</span></div></article>
+    <article class="svc reveal"><div class="icon" style="background:var(--lav)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></div><h3>Custom software, built around you.</h3><p>Websites, dashboards and internal tools built around how your business actually runs — not templates.</p><div class="chips"><span>Websites</span><span>Dashboards</span><span>Internal tools</span></div></article>
+    <article class="svc reveal"><div class="icon" style="background:var(--yellow)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><h3>Mobile apps, in your pocket.</h3><p>iOS &amp; Android apps with a native feel — designed, built and shipped, from MVP to product.</p><div class="chips"><span>iOS</span><span>Android</span><span>MVP</span></div></article>
+    <article class="svc reveal"><div class="icon" style="background:var(--cobalt);color:#fff"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></svg></div><h3>SaaS platforms that scale.</h3><p>Multi-user platforms with billing, dashboards and teams — built to grow with you.</p><div class="chips"><span>Platforms</span><span>Billing</span><span>Teams</span></div></article>
+    <article class="svc reveal"><div class="icon" style="background:var(--pink)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 2v4"/><path d="M17 4h4"/></svg></div><h3>AI inside your product.</h3><p>Chat, search over your documents, drafting and classification — added to what you already run, with guardrails.</p><div class="chips"><span>Chat</span><span>Search</span><span>Drafting</span></div></article>
+    <article class="svc reveal"><div class="icon" style="background:var(--mint)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 3H2l8 9.5V19l4 2v-8.5z"/></svg></div><h3>No lead left behind.</h3><p>Every enquiry captured, qualified, followed up and tracked in one place — with an owner and a next step.</p><div class="chips"><span>Capture</span><span>Qualify</span><span>Follow up</span></div></article>
+    <article class="svc reveal" style="background:var(--ink);color:#fff"><div class="icon" style="background:var(--yellow)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div><h3>Not sure where to start?</h3><p style="color:rgba(255,255,255,.7)">Tell us the problem. We'll tell you honestly if an agent, an app, or neither is the fix.</p><div class="chips"><span><a href="mailto:team@arkayatech.in?subject=Start%20a%20project%20with%20Arkaya">team@arkayatech.in</a></span></div></article>
   </div>
 </section>
 
@@ -439,10 +445,10 @@ footer{padding:56px 0 44px}
       <h3>Pick your business</h3>
       <p>Every agent is trained on your approved details — services, prices, timings, FAQs. Nothing invented, ever.</p>
       <div class="biz-row" role="group" aria-label="Choose a sample business">
-        <button class="biz-btn" data-biz="clinic" aria-pressed="true">Clinic</button>
-        <button class="biz-btn" data-biz="salon" aria-pressed="false">Salon</button>
-        <button class="biz-btn" data-biz="coaching" aria-pressed="false">Coaching</button>
-        <button class="biz-btn" data-biz="realestate" aria-pressed="false">Real estate</button>
+        <button class="biz-btn" data-biz="clinic" aria-pressed="true"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v6a4 4 0 0 0 8 0V3"/><path d="M3 3h4"/><path d="M11 3h4"/><path d="M9 13v2a5 5 0 0 0 10 0v-1"/><circle cx="19" cy="11" r="2"/></svg>Clinic</button>
+        <button class="biz-btn" data-biz="salon" aria-pressed="false"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9"/><path d="M14.5 14.5 20 20"/><path d="M8.1 8.1 12 12"/></svg>Salon</button>
+        <button class="biz-btn" data-biz="coaching" aria-pressed="false"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c3 3 9 3 12 0v-3.5"/><path d="M22 10v6"/></svg>Coaching</button>
+        <button class="biz-btn" data-biz="realestate" aria-pressed="false"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>Real estate</button>
       </div>
       <div class="q-list" id="demo-questions"></div>
     </div>
@@ -453,7 +459,7 @@ footer{padding:56px 0 44px}
         <div id="demo-thread"><div class="bubble">Hi! Ask me anything a customer would — tap a question and watch.</div></div>
         <div class="owner-chips" id="demo-chips" aria-label="What the owner sees"></div>
       </div>
-      <p class="demo-note">Owner view: every chat becomes a saved lead with a follow-up — no enquiry dies in a thread.</p>
+      <p class="demo-note">Owner view: every chat becomes a saved lead with a follow-up and a named next step.</p>
     </div>
   </div>
 </section>
@@ -463,13 +469,13 @@ footer{padding:56px 0 44px}
   <div class="sec-head reveal">
     <div><div class="eyebrow">How we work</div>
     <h2>First call →<br><span class="it">live build.</span></h2></div>
-    <p>Product thinking, service rigour. A simple path, honest timelines in writing, and you approve before anything faces your customers.</p>
+    <p>A simple path: honest timelines in writing, fixed scope before build, and you approve before anything faces your customers.</p>
   </div>
   <div class="steps">
     <article class="step reveal" style="background:var(--yellow)"><div class="n">01</div><h3>Free call</h3><p>We look at what you are building and where it leaks — replies, follow-ups, manual work. You leave with a plan either way.</p></article>
-    <article class="step reveal" style="background:var(--mint)"><div class="n">02</div><h3>Your answers</h3><p>You approve the details: services, prices, timings, FAQs, scope. We only build from what you sign off.</p></article>
+    <article class="step reveal" style="background:var(--mint)"><div class="n">02</div><h3>You approve everything</h3><p>You approve the details: services, prices, timings, FAQs, scope. We only build from what you sign off.</p></article>
     <article class="step reveal" style="background:var(--lav)"><div class="n">03</div><h3>Build &amp; test</h3><p>We design, engineer and connect everything — then try to break it together before any customer sees it.</p></article>
-    <article class="step reveal" style="background:var(--pink)"><div class="n">04</div><h3>Live &amp; looked after</h3><p>It ships. We review, fix weak spots and keep improving — like we do for our own products.</p></article>
+    <article class="step reveal" style="background:var(--pink)"><div class="n">04</div><h3>Live, supported, improving</h3><p>It ships. We monitor, fix weak spots and keep improving — support terms agreed in writing before launch.</p></article>
   </div>
 </section>
 
@@ -478,10 +484,10 @@ footer{padding:56px 0 44px}
   <div class="eyebrow reveal">Why Arkaya</div>
   <h2 class="reveal">Straight answers,<br>no <span class="it">hype.</span></h2>
   <div class="why">
-    <article class="why-card reveal"><div class="icon" style="background:var(--yellow)">✳</div><h3>Product-first mindset</h3><p>We learn by building our own products — then bring that standard to your build.</p></article>
-    <article class="why-card reveal"><div class="icon" style="background:var(--mint)">↗</div><h3>Human handoff built in</h3><p>Our agents never trap your customer. Unsure means a human takes over.</p></article>
-    <article class="why-card reveal"><div class="icon" style="background:var(--lav)">⬢</div><h3>Your data, your accounts</h3><p>Leads, conversations and code belong to you. No lock-in games.</p></article>
-    <article class="why-card reveal"><div class="icon" style="background:var(--pink)">✓</div><h3>No fake promises</h3><p>We won't guarantee clients or rankings. We build the system that replies, follows up and books.</p></article>
+    <article class="why-card reveal"><div class="icon" style="background:var(--yellow)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="m12 15-3-3a22 22 0 0 1 2-4A12.9 12.9 0 0 1 22 2c0 2.7-.9 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><circle cx="15" cy="9" r="2"/></svg></div><h3>Product-first mindset</h3><p>We learn by building our own products — then bring that standard to your build.</p></article>
+    <article class="why-card reveal"><div class="icon" style="background:var(--mint)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg></div><h3>Human handoff built in</h3><p>Our agents never trap your customer. Unsure means a human takes over.</p></article>
+    <article class="why-card reveal"><div class="icon" style="background:var(--lav)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Your data, your accounts</h3><p>Leads, conversations and code belong to you, in your accounts. No lock-in games.</p></article>
+    <article class="why-card reveal"><div class="icon" style="background:var(--pink)"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg></div><h3>No fake promises</h3><p>We won't guarantee clients or rankings. We build the system that replies, follows up and books.</p></article>
   </div>
 </section>
 
@@ -493,8 +499,8 @@ footer{padding:56px 0 44px}
     <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Are you product-based or service-based?<span class="plus">+</span></button><div class="faq-a"><p>Both, equally. We design and ship our own AI products, and we build AI agents, automation, software and apps for clients. Product work keeps our standards high; client work keeps us grounded in real business problems.</p></div></div>
     <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Will the AI give wrong answers?<span class="plus">+</span></button><div class="faq-a"><p>Agents answer only from details you approve — services, prices, timings, FAQs. If a question falls outside that, the agent flags it for a human instead of guessing. You approve everything before it goes live.</p></div></div>
     <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Which channels do agents work on?<span class="plus">+</span></button><div class="faq-a"><p>WhatsApp, Instagram and your website are the usual starting points. We connect the channels your customers already use, and every conversation lands in one owner view.</p></div></div>
-    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">What does it cost?<span class="plus">+</span></button><div class="faq-a"><p>It depends on scope — a single agent is very different from a full platform. On the free call we map what you actually need and give you a fixed, written quote before any work starts. No surprises later.</p></div></div>
-    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">How long to go live?<span class="plus">+</span></button><div class="faq-a"><p>Agents and automation can go live fast once your details are approved. Apps and platforms take longer, and we give honest timelines in writing — then update you as we build, not after.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">What does it cost?<span class="plus">+</span></button><div class="faq-a"><p>A single agent setup is a fixed one-time quote; most small businesses start with a paid pilot before committing monthly. You get the exact number in writing on the free call — before any work.</p></div></div>
+    <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">How long to go live?<span class="plus">+</span></button><div class="faq-a"><p>Agents and automation go live after your details are approved and tested with you; apps and platforms are scoped in milestones. Either way, you get the timeline in writing before work starts, with updates as we build — not after.</p></div></div>
     <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Am I locked in?<span class="plus">+</span></button><div class="faq-a"><p>No. Your data, accounts, leads and code belong to you. If you ever leave, you take everything with you.</p></div></div>
   </div>
 </section>
@@ -513,6 +519,7 @@ footer{padding:56px 0 44px}
       <a class="btn btn-ghost" href="https://www.linkedin.com/company/arkaya-technologies/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
     <a class="mail" href="mailto:team@arkayatech.in">team@arkayatech.in</a>
+    <p style="margin-top:14px;font-size:14.5px">No spam, no obligation — tell us the problem and we'll reply with honest next steps.</p>
   </div>
 </section>
 </main>
@@ -528,7 +535,7 @@ footer{padding:56px 0 44px}
         <a href="mailto:team@arkayatech.in">team@arkayatech.in</a>
       </nav>
     </div>
-    <div class="copy"><span>© 2026 Arkaya Technologies — Products we ship. Services that sell.</span><span>Product-based + service-based · Built in India</span></div>
+    <div class="copy"><span>© 2026 Arkaya Technologies — Products we ship. Services that reply, follow up, and book.</span><span>Product-based + service-based · Built in India</span></div>
   </div>
 </footer>
 
@@ -562,19 +569,19 @@ document.querySelectorAll('.faq-item').forEach(function(item){
   var DATA={
     clinic:{who:'Clinic agent',qs:[
       {q:'Do you have a slot tomorrow evening?',a:'Yes — tomorrow 6:30 PM and 7:15 PM are open. Shall I book 6:30 PM for you? Just share your name and number.',chips:['Lead saved','Slot offered','Follow-up scheduled']},
-      {q:'What is the consultation fee?',a:'The first consultation fee is shared by the clinic team — I can have them confirm it with your booking. Want me to reserve a slot meanwhile?',chips:['Lead saved','Question flagged for human']},
+      {q:'What is the consultation fee?',a:'Consultation is ₹500 (sample fee), adjusted in your treatment. Shall I book tomorrow 6:30 PM for you?',chips:['Lead saved','Fee answered','Slot offered']},
       {q:'I need to reschedule my visit.',a:'No problem. I found your booking — the next open slots are tomorrow morning. Pick one and I will move it and send a reminder.',chips:['Booking updated','Reminder scheduled']}]},
     salon:{who:'Salon agent',qs:[
       {q:'Can I book a haircut this Saturday?',a:'Saturday 11 AM and 4 PM are available. I can hold 11 AM for you — name and number, please?',chips:['Lead saved','Slot held','Follow-up scheduled']},
-      {q:'Do you do bridal makeup?',a:'Yes, bridal packages are available. I will share the package details and check your date with the team right away.',chips:['Lead saved','Package enquiry flagged']},
+      {q:'Do you do bridal makeup?',a:'Yes — bridal packages start at ₹25,000 (sample price). Share your date and I will check availability right away.',chips:['Lead saved','Price answered','Date check started']},
       {q:'How long does a keratin treatment take?',a:'Usually around 2–3 hours depending on hair length. Want me to book a free consultation first?',chips:['Lead saved','Consultation offered']}]},
     coaching:{who:'Coaching agent',qs:[
-      {q:'When does the next batch start?',a:'The next batch starts soon and seats are limited. I can reserve your seat and share the full schedule — shall I?',chips:['Lead saved','Seat interest noted','Follow-up scheduled']},
+      {q:'When does the next batch start?',a:'The next batch starts soon. I can share the full schedule and book you a free demo class — shall I?',chips:['Lead saved','Schedule offered','Demo offered']},
       {q:'Is there a demo class?',a:'Yes, a free demo class is available this week. I will book your spot and send the joining details.',chips:['Demo booked','Reminder scheduled']},
-      {q:'What is the course fee?',a:'Fees depend on the course and batch. I will have the counsellor share exact details and any current offers.',chips:['Lead saved','Counsellor follow-up']}]},
+      {q:'What is the course fee?',a:'The foundation course fee is ₹15,000 (sample fee); exact fee depends on your batch. Want the counsellor to confirm and book a free demo?',chips:['Lead saved','Fee answered','Counsellor follow-up']}]},
     realestate:{who:'Real-estate agent',qs:[
       {q:'Is the 3BHK still available?',a:'Yes, it is available. I can schedule a site visit this weekend and share the location and details now.',chips:['Lead saved','Visit offered','Follow-up scheduled']},
-      {q:'Can you share the price and floor plan?',a:'Sharing the brochure and floor plan right away. The team will confirm the latest pricing on a quick call.',chips:['Brochure sent (sample)','Lead qualified']},
+      {q:'Can you share the price and floor plan?',a:'Sharing the brochure and floor plan right away. The 3BHK starts at ₹85 lakh (sample price) — want a site visit this weekend?',chips:['Brochure sent (sample)','Price answered','Lead qualified']},
       {q:'I want a visit on Sunday.',a:'Sunday 11 AM works. I have noted it — the team will confirm and send directions before your visit.',chips:['Visit booked','Reminder scheduled']}]}
   };
   var thread=document.getElementById('demo-thread'),chipsEl=document.getElementById('demo-chips'),
