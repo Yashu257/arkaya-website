@@ -377,11 +377,15 @@ h1 .chip svg{width:.62em;height:.62em}
 
 /* ABOUT */
 .about-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:20px;margin-top:52px;align-items:stretch}
-.founder-card{background:var(--ink);color:#fff;border:1.5px solid var(--ink);border-radius:32px;padding:40px;display:flex;flex-direction:column}
-.founder-ava{width:84px;height:84px;border-radius:50%;background:var(--yellow);border:2px solid #fff;display:grid;place-items:center;font-size:30px;font-weight:900;color:var(--ink);letter-spacing:-.02em}
-.founder-card h3{font-size:32px;letter-spacing:-.02em;margin:24px 0 6px}
-.founder-card .role{color:var(--yellow);font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
-.founder-card p{color:rgba(255,255,255,.72);line-height:1.6;font-weight:500;margin-top:18px;font-size:15.5px}
+.company-card{background:var(--ink);color:#fff;border:1.5px solid var(--ink);border-radius:32px;padding:40px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.company-card::after{content:"";position:absolute;right:-70px;bottom:-70px;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(255,216,77,.9),rgba(255,75,51,.55) 55%,transparent 72%);opacity:.55;pointer-events:none}
+.company-mark{width:84px;height:84px;border-radius:24px;background:var(--yellow);border:2px solid #fff;display:grid;place-items:center;font-size:38px;font-weight:900;color:var(--ink);letter-spacing:-.02em;position:relative}
+.company-mark i{position:absolute;top:-12px;right:-10px;font-style:normal;color:var(--coral);font-size:30px;line-height:1}
+.company-card h3{font-size:32px;letter-spacing:-.02em;margin:24px 0 6px;position:relative;z-index:1}
+.company-card .role{color:var(--yellow);font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;position:relative;z-index:1}
+.company-card p{color:rgba(255,255,255,.72);line-height:1.6;font-weight:500;margin-top:18px;font-size:15.5px;position:relative;z-index:1}
+.company-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:26px;position:relative;z-index:1}
+.company-tags span{font-size:12.5px;font-weight:800;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:7px 13px;color:#fff}
 .about-copy{display:grid;gap:20px}
 .about-block{background:var(--white);border:1.5px solid var(--ink);border-radius:var(--radius);padding:32px}
 .about-block h3{font-size:24px;letter-spacing:-.02em;margin-bottom:10px}
@@ -389,13 +393,6 @@ h1 .chip svg{width:.62em;height:.62em}
 .about-block p b{color:var(--ink)}
 .about-points{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
 .about-points span{font-size:13px;font-weight:800;border:1.5px solid var(--ink);border-radius:999px;padding:7px 14px}
-/* TECH STACK */
-.stack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:52px}
-.stack-card{background:var(--white);border:1.5px solid var(--ink);border-radius:var(--radius);padding:28px;transition:transform .2s,box-shadow .2s}
-.stack-card:hover{transform:translateY(-5px);box-shadow:0 10px 0 rgba(17,17,16,.9)}
-.stack-card .s-label{font-size:11.5px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.stack-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.stack-chips span{font-weight:800;font-size:15px;border:1.5px solid var(--ink);border-radius:999px;padding:8px 16px}
 /* CONTACT FORM */
 .contact-shell{margin-top:52px;background:var(--yellow);border:1.5px solid var(--ink);border-radius:36px;padding:18px;display:grid;grid-template-columns:1fr 1.25fr;gap:18px}
 .contact-copy{padding:36px}
@@ -418,11 +415,9 @@ h1 .chip svg{width:.62em;height:.62em}
 .form-note{margin-top:16px;font-size:13.5px;line-height:1.55;color:var(--muted);font-weight:500}
 .form-error{display:none;margin-top:16px;background:#ffe3de;border:1.5px solid var(--coral);border-radius:14px;padding:13px 16px;font-weight:700;font-size:14.5px}
 .form-error.on{display:block}
-@media(max-width:1020px){.stack-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:680px){
   .about-grid,.contact-shell{grid-template-columns:1fr}
-  .stack-grid{grid-template-columns:1fr;gap:16px;margin-top:38px}
-  .founder-card,.about-block{padding:28px 24px}
+  .company-card,.about-block{padding:28px 24px}
   .contact-shell{padding:12px;border-radius:30px;margin-top:38px}
   .contact-copy{padding:26px 20px 8px}.contact-copy h3{font-size:28px}
   .contact-form{padding:26px 20px;border-radius:22px}
@@ -864,40 +859,24 @@ footer{padding:56px 0 44px}
 <section class="wrap sec" id="about" aria-labelledby="about-title">
   <div class="sec-head reveal">
     <div><div class="eyebrow">About Arkaya</div>
-    <h2 id="about-title">Founder-led.<br><span class="it">Built with intent.</span></h2></div>
+    <h2 id="about-title">Built with intent.<br><span class="it">Shipped with care.</span></h2></div>
     <p>Arkaya exists because good businesses lose customers to slow replies and forgotten follow-ups — and because building our own products keeps our client work honest.</p>
   </div>
   <div class="about-grid">
-    <article class="founder-card reveal">
-      <div class="founder-ava" aria-hidden="true">YK</div>
-      <h3>Yashwanth K</h3>
-      <p class="role">Founder · AI Engineer</p>
-      <p>Arkaya is founder-led — you work directly with the person designing and building your product or agent. No hand-offs, no account-manager telephone game.</p>
+    <article class="company-card reveal">
+      <div class="company-mark" aria-hidden="true">A<i>*</i></div>
+      <h3>Arkaya Technologies</h3>
+      <p class="role">Products + Services</p>
+      <p>Arkaya builds its own AI products and client systems — agents, automation, software and apps. You work directly with the builders designing and shipping your product. No hand-offs, no account-manager telephone game.</p>
+      <div class="company-tags"><span>AI products</span><span>Client systems</span><span>Direct builds</span></div>
     </article>
     <div class="about-copy">
       <article class="about-block reveal"><h3>Why Arkaya exists</h3>
         <p>Every day, clinics, salons, coaching institutes and founders lose real enquiries — not because their work is weak, but because a reply came late or a follow-up never went out. <b>Arkaya builds the systems that answer, follow up and book</b> — and ships its own AI products alongside client work, so we use what we sell.</p></article>
       <article class="about-block reveal"><h3>What makes us different</h3>
         <p>Products and services, both matter — equally. We state our limits plainly, quote fixed prices in writing, and never promise clients or rankings we cannot control.</p>
-        <div class="about-points"><span style="background:var(--yellow)">Founder-led builds</span><span style="background:var(--mint)">Honest limits</span><span style="background:var(--pink)">Fixed quotes</span><span style="background:var(--lav)">No fake promises</span></div></article>
+        <div class="about-points"><span style="background:var(--yellow)">Direct builds</span><span style="background:var(--mint)">Honest limits</span><span style="background:var(--pink)">Fixed quotes</span><span style="background:var(--lav)">No fake promises</span></div></article>
     </div>
-  </div>
-</section>
-
-<!-- TECH STACK -->
-<section class="wrap sec" id="stack" aria-labelledby="stack-title">
-  <div class="sec-head reveal">
-    <div><div class="eyebrow">Technology stack</div>
-    <h2 id="stack-title">Tools we<br><span class="it">build with.</span></h2></div>
-    <p>Proven, boring-in-a-good-way technology — chosen per project, owned by you, no lock-in games.</p>
-  </div>
-  <div class="stack-grid">
-    <article class="stack-card reveal"><p class="s-label">Frontend &amp; web</p><div class="stack-chips"><span style="background:var(--yellow)">React</span><span style="background:var(--mint)">Next.js</span></div></article>
-    <article class="stack-card reveal"><p class="s-label">Backend &amp; APIs</p><div class="stack-chips"><span style="background:var(--lav)">Python</span><span style="background:var(--pink)">Node.js</span></div></article>
-    <article class="stack-card reveal"><p class="s-label">Mobile apps</p><div class="stack-chips"><span style="background:var(--mint)">Flutter</span><span style="background:var(--yellow)">iOS + Android</span></div></article>
-    <article class="stack-card reveal"><p class="s-label">Data &amp; auth</p><div class="stack-chips"><span style="background:var(--pink)">Firebase</span><span style="background:var(--lav)">PostgreSQL</span></div></article>
-    <article class="stack-card reveal"><p class="s-label">Cloud &amp; deploy</p><div class="stack-chips"><span style="background:var(--yellow)">Render</span><span style="background:var(--mint)">Vercel</span><span style="background:var(--lav)">Cloud</span></div></article>
-    <article class="stack-card reveal"><p class="s-label">AI &amp; messaging</p><div class="stack-chips"><span style="background:var(--pink)">Gemini</span><span style="background:var(--yellow)">OpenAI</span><span style="background:var(--mint)">LLMs</span><span style="background:var(--lav)">WhatsApp Cloud API</span></div></article>
   </div>
 </section>
 
@@ -1181,6 +1160,7 @@ if(window.gsap && window.ScrollTrigger && !REDUCED){
 }else{
   document.documentElement.classList.add('no-anim');
 }
+
 </script>
 </body>
 </html>
