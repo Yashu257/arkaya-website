@@ -747,6 +747,42 @@ footer{padding:56px 0 44px}
   .problem-grid,.pillars,.services,.steps,.why,.about-grid,.faq,
   .work-folder-wrap,.demo-shell,.contact-shell{margin-top:28px}
 }
+
+/* MOBILE FOLDER OPEN v26 — papers stay inside folder, small smooth lift */
+@media(max-width:760px){
+  .mega-folder{overflow:visible}
+  .mf-paper{top:64px;width:34%;height:188px;
+    transition:transform .5s cubic-bezier(.22,1,.36,1)}
+  .mf-p1{left:1.5%;transform:rotate(-3deg) translateY(4px)}
+  .mf-p2{left:22.5%;transform:rotate(-1deg) translateY(0)}
+  .mf-p3{left:43.5%;transform:rotate(1deg) translateY(2px)}
+  .mf-p4{left:64%;transform:rotate(3deg) translateY(6px)}
+  /* touch hover/focus must not lift papers */
+  .mega-folder:hover .mf-p1,.mega-folder:focus-visible .mf-p1{transform:rotate(-3deg) translateY(4px)}
+  .mega-folder:hover .mf-p2,.mega-folder:focus-visible .mf-p2{transform:rotate(-1deg) translateY(0)}
+  .mega-folder:hover .mf-p3,.mega-folder:focus-visible .mf-p3{transform:rotate(1deg) translateY(2px)}
+  .mega-folder:hover .mf-p4,.mega-folder:focus-visible .mf-p4{transform:rotate(3deg) translateY(6px)}
+  .mega-folder:hover .mf-front,.mega-folder:focus-visible .mf-front{transform:none}
+  /* open: max -10px lift, no overflow past folder top/sides */
+  .work-folder-wrap.open .mf-p1,
+  .work-folder-wrap.open .mega-folder:hover .mf-p1,
+  .work-folder-wrap.open .mega-folder:focus-visible .mf-p1{transform:rotate(-3.5deg) translateY(-6px)}
+  .work-folder-wrap.open .mf-p2,
+  .work-folder-wrap.open .mega-folder:hover .mf-p2,
+  .work-folder-wrap.open .mega-folder:focus-visible .mf-p2{transform:rotate(-1.5deg) translateY(-10px)}
+  .work-folder-wrap.open .mf-p3,
+  .work-folder-wrap.open .mega-folder:hover .mf-p3,
+  .work-folder-wrap.open .mega-folder:focus-visible .mf-p3{transform:rotate(1.5deg) translateY(-8px)}
+  .work-folder-wrap.open .mf-p4,
+  .work-folder-wrap.open .mega-folder:hover .mf-p4,
+  .work-folder-wrap.open .mega-folder:focus-visible .mf-p4{transform:rotate(3.5deg) translateY(-4px)}
+  .work-folder-wrap.open .mf-front{transform:translateY(4px)}
+  .mf-front{transition:transform .5s cubic-bezier(.22,1,.36,1)}
+  /* panel heading clear of nav + sticky CTA */
+  .work-panel{margin-top:52px;scroll-margin-top:96px;
+    padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  .work-panel-head{margin-top:24px}
+}
 </style>
 </head>
 <body>
@@ -1338,6 +1374,16 @@ document.querySelectorAll('.faq-item').forEach(function(item){
     if(label)label.textContent=open?'Close folder':'Open folder';
     panel.hidden=!open;
     if(!open&&focusBack)btn.focus();
+    if(open&&window.innerWidth<=760){
+      /* bring panel heading into view below nav, above sticky CTA */
+      requestAnimationFrame(function(){
+        setTimeout(function(){
+          var y=panel.getBoundingClientRect().top+window.pageYOffset-96;
+          window.scrollTo({top:Math.max(0,y),
+            behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+        },60);
+      });
+    }
   }
   btn.addEventListener('click',function(){setOpen(panel.hidden,false);});
   if(closeBtn)closeBtn.addEventListener('click',function(){setOpen(false,true);});
